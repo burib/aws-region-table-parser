@@ -38,7 +38,8 @@ function update_data() {
   # declared separately: `local X=$(cmd)` would hide a failing cmd from `set -e`
   local RAW RESPONSE REGION_INFO
   RAW=$(curl -fsS --max-time 60 --retry 3 "$SOURCE_URL")
-  RESPONSE=$(jq '[.prices[] | { id: .id | split(":")[0], region: .attributes["aws:region"], serviceName: .attributes["aws:serviceName"] | gsub("^\\s+|\\s+$";""), serviceUrl: .attributes["aws:serviceUrl"] }]' <<< "$RAW")
+  # AWS returns entries in a different order every day; sort so unchanged data means no new commit/version
+  RESPONSE=$(jq '[.prices[] | { id: .id | split(":")[0], region: .attributes["aws:region"], serviceName: .attributes["aws:serviceName"] | gsub("^\\s+|\\s+$";""), serviceUrl: .attributes["aws:serviceUrl"] }] | sort_by(.serviceName, .region, .id, .serviceUrl)' <<< "$RAW")
 
   # refuse to overwrite good data with an empty or broken feed
   if [[ $(jq 'length' <<< "$RESPONSE") -lt 100 ]]; then
