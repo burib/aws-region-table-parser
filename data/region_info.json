@@ -3848,7 +3848,7 @@
     ]
   },
   "eu-west-1": {
-    "count": 192,
+    "count": 193,
     "serviceNames": [
       "AD Connector",
       "Amazon API Gateway",
@@ -3934,6 +3934,7 @@
       "AWS CodeDeploy",
       "AWS CodePipeline",
       "AWS Config",
+      "AWS Context",
       "AWS Control Tower",
       "AWS Database Migration Service (AWS DMS)",
       "AWS DataSync",
@@ -5297,7 +5298,7 @@
     ]
   },
   "us-east-1": {
-    "count": 201,
+    "count": 202,
     "serviceNames": [
       "AD Connector",
       "Amazon API Gateway",
@@ -5386,6 +5387,7 @@
       "AWS CodeDeploy",
       "AWS CodePipeline",
       "AWS Config",
+      "AWS Context",
       "AWS Control Tower",
       "AWS Database Migration Service (AWS DMS)",
       "AWS DataSync",
@@ -6188,7 +6190,7 @@
     ]
   },
   "us-west-2": {
-    "count": 196,
+    "count": 197,
     "serviceNames": [
       "AD Connector",
       "Amazon API Gateway",
@@ -6277,6 +6279,7 @@
       "AWS CodeDeploy",
       "AWS CodePipeline",
       "AWS Config",
+      "AWS Context",
       "AWS Control Tower",
       "AWS Database Migration Service (AWS DMS)",
       "AWS DataSync",

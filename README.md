@@ -44,7 +44,7 @@ Every change in AWS's data gets a [release](https://github.com/burib/aws-region-
 - **npm:** every release is also a new version of [`aws-region-table-parser`](https://www.npmjs.com/package/aws-region-table-parser).
 
 <!--START_SECTION:region_summary-->
-**200 services** in **37 regions**, plus [AWS China](#aws-china) with 121 services in 2 regions · data as of 2026-12-01
+**201 services** in **37 regions**, plus [AWS China](#aws-china) with 121 services in 2 regions · data as of 2026-12-03
 
 ## Services per region
 
@@ -57,12 +57,12 @@ Every change in AWS's data gets a [release](https://github.com/burib/aws-region-
 
 | Region | Name | Services |
 | --- | --- | ---: |
-| [us-east-1](./data/region_info/us-east-1.json) | US East (N. Virginia) | 200 |
-| [us-west-2](./data/region_info/us-west-2.json) | US West (Oregon) | 195 |
+| [us-east-1](./data/region_info/us-east-1.json) | US East (N. Virginia) | 201 |
+| [us-west-2](./data/region_info/us-west-2.json) | US West (Oregon) | 196 |
 | [eu-central-1](./data/region_info/eu-central-1.json) | Europe (Frankfurt) | 193 |
+| [eu-west-1](./data/region_info/eu-west-1.json) | Europe (Ireland) | 193 |
 | [ap-northeast-1](./data/region_info/ap-northeast-1.json) | Asia Pacific (Tokyo) | 192 |
 | [ap-southeast-2](./data/region_info/ap-southeast-2.json) | Asia Pacific (Sydney) | 192 |
-| [eu-west-1](./data/region_info/eu-west-1.json) | Europe (Ireland) | 192 |
 | [ap-southeast-1](./data/region_info/ap-southeast-1.json) | Asia Pacific (Singapore) | 191 |
 | [eu-west-2](./data/region_info/eu-west-2.json) | Europe (London) | 191 |
 | [us-east-2](./data/region_info/us-east-2.json) | US East (Ohio) | 189 |
@@ -224,6 +224,7 @@ Every change in AWS's data gets a [release](https://github.com/burib/aws-region-
 | [AWS CodeDeploy](https://aws.amazon.com/codedeploy/) | 37 | all |
 | [AWS CodePipeline](https://aws.amazon.com/codepipeline/) | 33 | all except ap-east-2, ap-southeast-7, ca-west-1, mx-central-1 |
 | [AWS Config](https://aws.amazon.com/config/) | 37 | all |
+| [AWS Context](https://aws.amazon.com/data/context/) | 3 | eu-west-1, us-east-1, us-west-2 |
 | [AWS Control Tower](https://aws.amazon.com/controltower) | 37 | all |
 | [AWS Database Migration Service (AWS DMS)](https://aws.amazon.com/dms/) | 37 | all |
 | [AWS DataSync](https://aws.amazon.com/datasync) | 37 | all |
@@ -284,7 +285,7 @@ Every change in AWS's data gets a [release](https://github.com/burib/aws-region-
 | [AWS Step Functions](https://aws.amazon.com/step-functions/) | 37 | all |
 | [AWS Storage Gateway](https://aws.amazon.com/storagegateway/) | 37 | all |
 | [AWS Sustainability](https://aws.amazon.com/sustainability/tools/console/) | 34 | all except eusc-de-east-1, us-gov-east-1, us-gov-west-1 |
-| [AWS Systems Manager](https://aws.amazon.com/systems-manager/) | 37 | all |
+| [AWS Systems Manager](https://aws.amazon.com/systems-manager) | 37 | all |
 | [AWS Transfer Family](https://aws.amazon.com/aws-transfer-family/) | 37 | all |
 | [AWS Transit Gateway](https://aws.amazon.com/transit-gateway/) | 37 | all |
 | [AWS Verified Access](https://aws.amazon.com/verified-access/) | 20 | all except af-south-1, ap-east-1, ap-east-2, ap-northeast-3, ap-south-2, ap-southeast-4, ap-southeast-5, ap-southeast-6, ap-southeast-7, ca-west-1, eu-central-2, eu-south-2, eu-west-3, eusc-de-east-1, me-central-1, me-south-1, mx-central-1 |

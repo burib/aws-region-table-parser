@@ -1,5 +1,5 @@
 {
-  "count": 192,
+  "count": 193,
   "serviceNames": [
     "AD Connector",
     "Amazon API Gateway",
@@ -85,6 +85,7 @@
     "AWS CodeDeploy",
     "AWS CodePipeline",
     "AWS Config",
+    "AWS Context",
     "AWS Control Tower",
     "AWS Database Migration Service (AWS DMS)",
     "AWS DataSync",
