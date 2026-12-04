@@ -44,7 +44,7 @@ Every change in AWS's data gets a [release](https://github.com/burib/aws-region-
 - **npm:** every release is also a new version of [`aws-region-table-parser`](https://www.npmjs.com/package/aws-region-table-parser).
 
 <!--START_SECTION:region_summary-->
-**201 services** in **37 regions**, plus [AWS China](#aws-china) with 121 services in 2 regions · data as of 2026-12-03
+**202 services** in **37 regions**, plus [AWS China](#aws-china) with 121 services in 2 regions · data as of 2026-12-04
 
 ## Services per region
 
@@ -57,7 +57,7 @@ Every change in AWS's data gets a [release](https://github.com/burib/aws-region-
 
 | Region | Name | Services |
 | --- | --- | ---: |
-| [us-east-1](./data/region_info/us-east-1.json) | US East (N. Virginia) | 201 |
+| [us-east-1](./data/region_info/us-east-1.json) | US East (N. Virginia) | 202 |
 | [us-west-2](./data/region_info/us-west-2.json) | US West (Oregon) | 196 |
 | [eu-central-1](./data/region_info/eu-central-1.json) | Europe (Frankfurt) | 193 |
 | [eu-west-1](./data/region_info/eu-west-1.json) | Europe (Ireland) | 193 |
@@ -302,6 +302,7 @@ Every change in AWS's data gets a [release](https://github.com/burib/aws-region-
 | [Security Hub](https://aws.amazon.com/security-hub/) | 34 | all except ap-east-2, ap-southeast-6, eusc-de-east-1 |
 | [Security Hub CSPM](https://aws.amazon.com/security-hub/) | 37 | all |
 | [Service Quotas](https://docs.aws.amazon.com/servicequotas/latest/userguide/intro.html) | 37 | all |
+| [Web Answer on Amazon Bedrock AgentCore](https://aws.amazon.com/bedrock/grounding/web-answer/) | 1 | us-east-1 |
 
 ## AWS China
 
