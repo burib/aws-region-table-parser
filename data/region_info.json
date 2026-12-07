@@ -4434,7 +4434,7 @@
     ]
   },
   "eusc-de-east-1": {
-    "count": 113,
+    "count": 114,
     "serviceNames": [
       "AD Connector",
       "Amazon API Gateway",
@@ -4524,6 +4524,7 @@
       "AWS Private Certificate Authority",
       "AWS PrivateLink",
       "AWS Resource Access Manager (RAM)",
+      "AWS Resource Explorer",
       "AWS Resource Groups",
       "AWS Secrets Manager",
       "AWS Security Hub",
