@@ -1351,7 +1351,7 @@
     "c94026c08742848635ce2a1397a591cdf0de93919eed0dad4c0524d95db4fadd": {
       "code": "c94026c08742848635ce2a1397a591cdf0de93919eed0dad4c0524d95db4fadd",
       "name": "AWS Elastic Disaster Recovery (DRS)",
-      "count": 37,
+      "count": 38,
       "regions": [
         "af-south-1",
         "ap-east-1",
@@ -1384,6 +1384,7 @@
         "me-south-1",
         "mx-central-1",
         "sa-east-1",
+        "sa-west-1",
         "us-east-1",
         "us-east-2",
         "us-gov-east-1",
@@ -1675,7 +1676,7 @@
     "8df16a8afc905b6c881c724fbb24544386a67e86b28fcf658d7c15d9c6b1cc78": {
       "code": "8df16a8afc905b6c881c724fbb24544386a67e86b28fcf658d7c15d9c6b1cc78",
       "name": "AWS Global Accelerator",
-      "count": 34,
+      "count": 35,
       "regions": [
         "af-south-1",
         "ap-east-1",
@@ -1707,6 +1708,7 @@
         "me-south-1",
         "mx-central-1",
         "sa-east-1",
+        "sa-west-1",
         "us-east-1",
         "us-east-2",
         "us-west-1",

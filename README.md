@@ -44,7 +44,7 @@ Every change in AWS's data gets a [release](https://github.com/burib/aws-region-
 - **npm:** every release is also a new version of [`aws-region-table-parser`](https://www.npmjs.com/package/aws-region-table-parser).
 
 <!--START_SECTION:region_summary-->
-**203 services** in **38 regions**, plus [AWS China](#aws-china) with 121 services in 2 regions · data as of 2026-12-11
+**203 services** in **38 regions**, plus [AWS China](#aws-china) with 121 services in 2 regions · data as of 2026-12-12
 
 ## Services per region
 
@@ -96,7 +96,7 @@ Every change in AWS's data gets a [release](https://github.com/burib/aws-region-
 | [eusc-de-east-1](./data/region_info/eusc-de-east-1.json) | AWS European Sovereign Cloud (Germany) | 115 |
 | [cn-north-1](./data/region_info/cn-north-1.json) | China (Beijing) | 112 |
 | [cn-northwest-1](./data/region_info/cn-northwest-1.json) | China (Ningxia) | 112 |
-| [sa-west-1](./data/region_info/sa-west-1.json) | South America (Chile) | 75 |
+| [sa-west-1](./data/region_info/sa-west-1.json) | South America (Chile) | 77 |
 
 ## Where each service is available
 
@@ -235,7 +235,7 @@ Every change in AWS's data gets a [release](https://github.com/burib/aws-region-
 | [AWS Directory Service](https://aws.amazon.com/directoryservice/) | 37 | all except sa-west-1 |
 | [AWS Directory Service for Microsoft Active Directory](https://docs.aws.amazon.com/directoryservice/latest/admin-guide/directory_microsoft_ad.html) | 37 | all except sa-west-1 |
 | [AWS Elastic Beanstalk](https://aws.amazon.com/elasticbeanstalk/) | 34 | all except ap-east-2, eusc-de-east-1, mx-central-1, sa-west-1 |
-| [AWS Elastic Disaster Recovery (DRS)](https://aws.amazon.com/disaster-recovery/) | 37 | all except sa-west-1 |
+| [AWS Elastic Disaster Recovery (DRS)](https://aws.amazon.com/disaster-recovery/) | 38 | all |
 | [AWS Elemental MediaConnect](https://aws.amazon.com/mediaconnect) | 23 | all except ap-east-2, ap-southeast-3, ap-southeast-6, ap-southeast-7, ca-west-1, eu-central-2, eu-south-1, eu-south-2, eusc-de-east-1, il-central-1, me-south-1, mx-central-1, sa-west-1, us-gov-east-1, us-gov-west-1 |
 | [AWS Elemental MediaConvert](https://aws.amazon.com/mediaconvert/) | 22 | all except ap-east-1, ap-east-2, ap-south-2, ap-southeast-3, ap-southeast-6, ap-southeast-7, ca-west-1, eu-central-2, eu-south-1, eu-south-2, eusc-de-east-1, il-central-1, me-south-1, mx-central-1, sa-west-1, us-gov-east-1 |
 | [AWS Elemental MediaLive](https://aws.amazon.com/medialive/) | 20 | all except af-south-1, ap-east-1, ap-east-2, ap-southeast-3, ap-southeast-6, ap-southeast-7, ca-west-1, eu-central-2, eu-south-1, eu-south-2, eusc-de-east-1, il-central-1, me-south-1, mx-central-1, sa-west-1, us-gov-east-1, us-gov-west-1, us-west-1 |
@@ -245,7 +245,7 @@ Every change in AWS's data gets a [release](https://github.com/burib/aws-region-
 | [AWS End User Messaging](https://aws.amazon.com/end-user-messaging/amazon-pinpoint-aws-end-user-messaging-landing-page/) | 37 | all except sa-west-1 |
 | [AWS Fault Injection Service](https://aws.amazon.com/fis/) | 26 | all except ap-east-2, ap-south-2, ap-southeast-3, ap-southeast-4, ap-southeast-5, ap-southeast-6, ap-southeast-7, ca-west-1, eusc-de-east-1, il-central-1, mx-central-1, sa-west-1 |
 | [AWS Firewall Manager](https://aws.amazon.com/firewall-manager/) | 36 | all except eusc-de-east-1, sa-west-1 |
-| [AWS Global Accelerator](https://aws.amazon.com/global-accelerator) | 34 | all except eusc-de-east-1, sa-west-1, us-gov-east-1, us-gov-west-1 |
+| [AWS Global Accelerator](https://aws.amazon.com/global-accelerator) | 35 | all except eusc-de-east-1, us-gov-east-1, us-gov-west-1 |
 | [AWS Glue](https://aws.amazon.com/glue/) | 37 | all except sa-west-1 |
 | [AWS Ground Station](https://aws.amazon.com/ground-station/) | 12 | af-south-1, ap-northeast-2, ap-southeast-1, ap-southeast-2, eu-central-1, eu-north-1, eu-west-1, me-south-1, sa-east-1, us-east-1, us-east-2, us-west-2 |
 | [AWS IAM Identity Center](https://aws.amazon.com/iam/identity-center/) | 37 | all except sa-west-1 |
