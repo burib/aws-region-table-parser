@@ -1,5 +1,5 @@
 {
-  "count": 112,
+  "count": 113,
   "serviceNames": [
     "Amazon API Gateway",
     "Amazon App Mesh",
@@ -9,6 +9,7 @@
     "Amazon Aurora - PostgreSQL-compatible",
     "Amazon Backup",
     "Amazon Batch",
+    "Amazon Bedrock AgentCore",
     "Amazon Certificate Manager",
     "Amazon Cloud Control API",
     "Amazon Cloud Map",

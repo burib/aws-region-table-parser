@@ -4,7 +4,7 @@
     "cn-north-1",
     "cn-northwest-1"
   ],
-  "servicesCount": 121,
+  "servicesCount": 122,
   "services": {
     "Amazon API Gateway": [
       "cn-north-1",
@@ -35,6 +35,10 @@
       "cn-northwest-1"
     ],
     "Amazon Batch": [
+      "cn-north-1",
+      "cn-northwest-1"
+    ],
+    "Amazon Bedrock AgentCore": [
       "cn-north-1",
       "cn-northwest-1"
     ],

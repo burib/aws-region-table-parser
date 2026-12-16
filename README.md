@@ -44,7 +44,7 @@ Every change in AWS's data gets a [release](https://github.com/burib/aws-region-
 - **npm:** every release is also a new version of [`aws-region-table-parser`](https://www.npmjs.com/package/aws-region-table-parser).
 
 <!--START_SECTION:region_summary-->
-**203 services** in **38 regions**, plus [AWS China](#aws-china) with 121 services in 2 regions · data as of 2026-12-12
+**203 services** in **38 regions**, plus [AWS China](#aws-china) with 122 services in 2 regions · data as of 2026-12-16
 
 ## Services per region
 
@@ -94,8 +94,8 @@ Every change in AWS's data gets a [release](https://github.com/burib/aws-region-
 | [mx-central-1](./data/region_info/mx-central-1.json) | Mexico (Central) | 126 |
 | [ap-east-2](./data/region_info/ap-east-2.json) | Asia Pacific (Taipei) | 121 |
 | [eusc-de-east-1](./data/region_info/eusc-de-east-1.json) | AWS European Sovereign Cloud (Germany) | 115 |
-| [cn-north-1](./data/region_info/cn-north-1.json) | China (Beijing) | 112 |
-| [cn-northwest-1](./data/region_info/cn-northwest-1.json) | China (Ningxia) | 112 |
+| [cn-north-1](./data/region_info/cn-north-1.json) | China (Beijing) | 113 |
+| [cn-northwest-1](./data/region_info/cn-northwest-1.json) | China (Ningxia) | 113 |
 | [sa-west-1](./data/region_info/sa-west-1.json) | South America (Chile) | 77 |
 
 ## Where each service is available
@@ -320,6 +320,7 @@ Beijing (cn-north-1) and Ningxia (cn-northwest-1) are not in AWS's global data. 
 | Amazon Aurora - PostgreSQL-compatible | ✓ | ✓ |
 | Amazon Backup | ✓ | ✓ |
 | Amazon Batch | ✓ | ✓ |
+| Amazon Bedrock AgentCore | ✓ | ✓ |
 | Amazon Budgets |  | ✓ |
 | Amazon Certificate Manager | ✓ | ✓ |
 | Amazon Cloud Control API | ✓ | ✓ |
