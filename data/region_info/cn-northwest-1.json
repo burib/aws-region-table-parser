@@ -1,5 +1,5 @@
 {
-  "count": 113,
+  "count": 114,
   "serviceNames": [
     "Amazon API Gateway",
     "Amazon App Mesh",
@@ -10,6 +10,7 @@
     "Amazon Backup",
     "Amazon Batch",
     "Amazon Bedrock AgentCore",
+    "Amazon Billing Conductor",
     "Amazon Budgets",
     "Amazon Certificate Manager",
     "Amazon Cloud Control API",

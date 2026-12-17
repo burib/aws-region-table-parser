@@ -1,5 +1,5 @@
 {
-  "count": 77,
+  "count": 78,
   "serviceNames": [
     "AWS AppConfig",
     "AWS Application Auto Scaling",
@@ -16,6 +16,7 @@
     "AWS Direct Connect",
     "AWS Elastic Disaster Recovery (DRS)",
     "AWS Global Accelerator",
+    "AWS IAM Identity Center",
     "AWS Identity and Access Management (IAM)",
     "AWS Identity and Access Management (IAM) Access Analyzer",
     "AWS Key Management Service (KMS)",

@@ -1784,7 +1784,7 @@
     "cc53e5e4dfa145139b738ec9ddbcf2fa24a6ce4ece0c2dad92e8762a4908f8ba": {
       "code": "cc53e5e4dfa145139b738ec9ddbcf2fa24a6ce4ece0c2dad92e8762a4908f8ba",
       "name": "AWS IAM Identity Center",
-      "count": 37,
+      "count": 38,
       "regions": [
         "af-south-1",
         "ap-east-1",
@@ -1817,6 +1817,7 @@
         "me-south-1",
         "mx-central-1",
         "sa-east-1",
+        "sa-west-1",
         "us-east-1",
         "us-east-2",
         "us-gov-east-1",
@@ -2524,7 +2525,7 @@
     "1361b7ccdad87264786dff3d2b8fd3935c30fa8dfc5c840ce29698bec267c2cb": {
       "code": "1361b7ccdad87264786dff3d2b8fd3935c30fa8dfc5c840ce29698bec267c2cb",
       "name": "AWS Payment Cryptography",
-      "count": 16,
+      "count": 17,
       "regions": [
         "af-south-1",
         "ap-northeast-1",
@@ -2533,6 +2534,7 @@
         "ap-south-2",
         "ap-southeast-1",
         "ap-southeast-2",
+        "ap-southeast-6",
         "ca-central-1",
         "eu-central-1",
         "eu-west-1",

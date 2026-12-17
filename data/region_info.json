@@ -2179,7 +2179,7 @@
     ]
   },
   "ap-southeast-6": {
-    "count": 126,
+    "count": 127,
     "serviceNames": [
       "AD Connector",
       "AWS AppConfig",
@@ -2223,6 +2223,7 @@
       "AWS Organizations",
       "AWS Outposts",
       "AWS Parallel Computing Service (PCS)",
+      "AWS Payment Cryptography",
       "AWS Private Certificate Authority",
       "AWS PrivateLink",
       "AWS Resource Access Manager (RAM)",
@@ -2898,7 +2899,7 @@
     ]
   },
   "cn-northwest-1": {
-    "count": 113,
+    "count": 114,
     "serviceNames": [
       "Amazon API Gateway",
       "Amazon App Mesh",
@@ -2909,6 +2910,7 @@
       "Amazon Backup",
       "Amazon Batch",
       "Amazon Bedrock AgentCore",
+      "Amazon Billing Conductor",
       "Amazon Budgets",
       "Amazon Certificate Manager",
       "Amazon Cloud Control API",
@@ -5315,7 +5317,7 @@
     ]
   },
   "sa-west-1": {
-    "count": 77,
+    "count": 78,
     "serviceNames": [
       "AWS AppConfig",
       "AWS Application Auto Scaling",
@@ -5332,6 +5334,7 @@
       "AWS Direct Connect",
       "AWS Elastic Disaster Recovery (DRS)",
       "AWS Global Accelerator",
+      "AWS IAM Identity Center",
       "AWS Identity and Access Management (IAM)",
       "AWS Identity and Access Management (IAM) Access Analyzer",
       "AWS Key Management Service (KMS)",

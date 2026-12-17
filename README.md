@@ -44,7 +44,7 @@ Every change in AWS's data gets a [release](https://github.com/burib/aws-region-
 - **npm:** every release is also a new version of [`aws-region-table-parser`](https://www.npmjs.com/package/aws-region-table-parser).
 
 <!--START_SECTION:region_summary-->
-**203 services** in **38 regions**, plus [AWS China](#aws-china) with 122 services in 2 regions · data as of 2026-12-16
+**203 services** in **38 regions**, plus [AWS China](#aws-china) with 123 services in 2 regions · data as of 2026-12-17
 
 ## Services per region
 
@@ -90,13 +90,13 @@ Every change in AWS's data gets a [release](https://github.com/burib/aws-region-
 | [ap-southeast-4](./data/region_info/ap-southeast-4.json) | Asia Pacific (Melbourne) | 141 |
 | [ap-southeast-7](./data/region_info/ap-southeast-7.json) | Asia Pacific (Thailand) | 133 |
 | [ca-west-1](./data/region_info/ca-west-1.json) | Canada West (Calgary) | 133 |
-| [ap-southeast-6](./data/region_info/ap-southeast-6.json) | AWS Asia Pacific (New Zealand) | 126 |
+| [ap-southeast-6](./data/region_info/ap-southeast-6.json) | AWS Asia Pacific (New Zealand) | 127 |
 | [mx-central-1](./data/region_info/mx-central-1.json) | Mexico (Central) | 126 |
 | [ap-east-2](./data/region_info/ap-east-2.json) | Asia Pacific (Taipei) | 121 |
 | [eusc-de-east-1](./data/region_info/eusc-de-east-1.json) | AWS European Sovereign Cloud (Germany) | 115 |
+| [cn-northwest-1](./data/region_info/cn-northwest-1.json) | China (Ningxia) | 114 |
 | [cn-north-1](./data/region_info/cn-north-1.json) | China (Beijing) | 113 |
-| [cn-northwest-1](./data/region_info/cn-northwest-1.json) | China (Ningxia) | 113 |
-| [sa-west-1](./data/region_info/sa-west-1.json) | South America (Chile) | 77 |
+| [sa-west-1](./data/region_info/sa-west-1.json) | South America (Chile) | 78 |
 
 ## Where each service is available
 
@@ -248,7 +248,7 @@ Every change in AWS's data gets a [release](https://github.com/burib/aws-region-
 | [AWS Global Accelerator](https://aws.amazon.com/global-accelerator) | 35 | all except eusc-de-east-1, us-gov-east-1, us-gov-west-1 |
 | [AWS Glue](https://aws.amazon.com/glue/) | 37 | all except sa-west-1 |
 | [AWS Ground Station](https://aws.amazon.com/ground-station/) | 12 | af-south-1, ap-northeast-2, ap-southeast-1, ap-southeast-2, eu-central-1, eu-north-1, eu-west-1, me-south-1, sa-east-1, us-east-1, us-east-2, us-west-2 |
-| [AWS IAM Identity Center](https://aws.amazon.com/iam/identity-center/) | 37 | all except sa-west-1 |
+| [AWS IAM Identity Center](https://aws.amazon.com/iam/identity-center/) | 38 | all |
 | [AWS Identity and Access Management (IAM)](https://aws.amazon.com/iam) | 38 | all |
 | [AWS Identity and Access Management (IAM) Access Analyzer](https://aws.amazon.com/iam/access-analyzer/) | 38 | all |
 | [AWS Interconnect](https://aws.amazon.com/interconnect/) | 21 | all except ap-east-1, ap-northeast-2, ap-south-1, ap-south-2, ap-southeast-3, ap-southeast-5, ap-southeast-7, ca-west-1, eu-south-2, eusc-de-east-1, il-central-1, me-central-1, me-south-1, mx-central-1, sa-west-1, us-gov-east-1, us-gov-west-1 |
@@ -267,7 +267,7 @@ Every change in AWS's data gets a [release](https://github.com/burib/aws-region-
 | [AWS Organizations](https://aws.amazon.com/organizations) | 38 | all |
 | [AWS Outposts](https://aws.amazon.com/outposts/) | 37 | all except sa-west-1 |
 | [AWS Parallel Computing Service (PCS)](https://aws.amazon.com/pcs/) | 27 | all except ap-east-1, ap-east-2, ap-southeast-7, ca-west-1, eu-central-2, eusc-de-east-1, il-central-1, me-central-1, me-south-1, mx-central-1, sa-west-1 |
-| [AWS Payment Cryptography](https://aws.amazon.com/payment-cryptography/) | 16 | af-south-1, ap-northeast-1, ap-northeast-3, ap-south-1, ap-south-2, ap-southeast-1, ap-southeast-2, ca-central-1, eu-central-1, eu-west-1, eu-west-2, eu-west-3, sa-east-1, us-east-1, us-east-2, us-west-2 |
+| [AWS Payment Cryptography](https://aws.amazon.com/payment-cryptography/) | 17 | af-south-1, ap-northeast-1, ap-northeast-3, ap-south-1, ap-south-2, ap-southeast-1, ap-southeast-2, ap-southeast-6, ca-central-1, eu-central-1, eu-west-1, eu-west-2, eu-west-3, sa-east-1, us-east-1, us-east-2, us-west-2 |
 | [AWS Private Certificate Authority](https://aws.amazon.com/private-ca/) | 38 | all |
 | [AWS PrivateLink](https://aws.amazon.com/privatelink/) | 38 | all |
 | [AWS Quick](https://aws.amazon.com/quicksuite/) | 25 | all except ap-east-1, ap-east-2, ap-northeast-3, ap-south-2, ap-southeast-4, ap-southeast-6, ap-southeast-7, ca-west-1, eusc-de-east-1, me-south-1, mx-central-1, sa-west-1, us-west-1 |
@@ -321,6 +321,7 @@ Beijing (cn-north-1) and Ningxia (cn-northwest-1) are not in AWS's global data. 
 | Amazon Backup | ✓ | ✓ |
 | Amazon Batch | ✓ | ✓ |
 | Amazon Bedrock AgentCore | ✓ | ✓ |
+| Amazon Billing Conductor |  | ✓ |
 | Amazon Budgets |  | ✓ |
 | Amazon Certificate Manager | ✓ | ✓ |
 | Amazon Cloud Control API | ✓ | ✓ |

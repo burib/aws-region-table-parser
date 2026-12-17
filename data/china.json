@@ -4,7 +4,7 @@
     "cn-north-1",
     "cn-northwest-1"
   ],
-  "servicesCount": 122,
+  "servicesCount": 123,
   "services": {
     "Amazon API Gateway": [
       "cn-north-1",
@@ -40,6 +40,9 @@
     ],
     "Amazon Bedrock AgentCore": [
       "cn-north-1",
+      "cn-northwest-1"
+    ],
+    "Amazon Billing Conductor": [
       "cn-northwest-1"
     ],
     "Amazon Budgets": [
