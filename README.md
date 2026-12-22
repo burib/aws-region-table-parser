@@ -44,7 +44,7 @@ Every change in AWS's data gets a [release](https://github.com/burib/aws-region-
 - **npm:** every release is also a new version of [`aws-region-table-parser`](https://www.npmjs.com/package/aws-region-table-parser).
 
 <!--START_SECTION:region_summary-->
-**203 services** in **38 regions**, plus [AWS China](#aws-china) with 123 services in 2 regions · data as of 2026-12-17
+**203 services** in **38 regions**, plus [AWS China](#aws-china) with 123 services in 2 regions · data as of 2026-12-22
 
 ## Services per region
 
@@ -72,15 +72,15 @@ Every change in AWS's data gets a [release](https://github.com/burib/aws-region-
 | [eu-west-3](./data/region_info/eu-west-3.json) | Europe (Paris) | 175 |
 | [eu-north-1](./data/region_info/eu-north-1.json) | Europe (Stockholm) | 173 |
 | [sa-east-1](./data/region_info/sa-east-1.json) | South America (São Paulo) | 173 |
-| [us-gov-west-1](./data/region_info/us-gov-west-1.json) | AWS GovCloud (US-West) | 163 |
+| [us-gov-west-1](./data/region_info/us-gov-west-1.json) | AWS GovCloud (US-West) | 165 |
 | [us-west-1](./data/region_info/us-west-1.json) | US West (N. California) | 163 |
 | [af-south-1](./data/region_info/af-south-1.json) | Africa (Cape Town) | 157 |
 | [ap-southeast-5](./data/region_info/ap-southeast-5.json) | Asia Pacific (Malaysia) | 154 |
 | [eu-south-1](./data/region_info/eu-south-1.json) | Europe (Milan) | 154 |
 | [ap-northeast-3](./data/region_info/ap-northeast-3.json) | Asia Pacific (Osaka) | 153 |
 | [eu-south-2](./data/region_info/eu-south-2.json) | Europe (Spain) | 153 |
+| [us-gov-east-1](./data/region_info/us-gov-east-1.json) | AWS GovCloud (US-East) | 151 |
 | [ap-east-1](./data/region_info/ap-east-1.json) | Asia Pacific (Hong Kong) | 150 |
-| [us-gov-east-1](./data/region_info/us-gov-east-1.json) | AWS GovCloud (US-East) | 149 |
 | [il-central-1](./data/region_info/il-central-1.json) | Israel (Tel Aviv) | 145 |
 | [ap-south-2](./data/region_info/ap-south-2.json) | Asia Pacific (Hyderabad) | 144 |
 | [me-central-1](./data/region_info/me-central-1.json) | Middle East (UAE) | 144 |
@@ -162,7 +162,7 @@ Every change in AWS's data gets a [release](https://github.com/burib/aws-region-
 | [Amazon Managed Service for Apache Flink](https://aws.amazon.com/managed-service-apache-flink/) | 37 | all except sa-west-1 |
 | [Amazon Managed Service for Prometheus](https://aws.amazon.com/prometheus/) | 37 | all except sa-west-1 |
 | [Amazon Managed Streaming for Apache Kafka (MSK)](https://aws.amazon.com/msk/) | 37 | all except sa-west-1 |
-| [Amazon Managed Workflows for Apache Airflow (MWAA)](https://aws.amazon.com/managed-workflows-for-apache-airflow/) | 32 | all except ap-east-2, ap-southeast-6, eusc-de-east-1, sa-west-1, us-gov-east-1, us-gov-west-1 |
+| [Amazon Managed Workflows for Apache Airflow (MWAA)](https://aws.amazon.com/managed-workflows-for-apache-airflow/) | 34 | all except ap-east-2, ap-southeast-6, eusc-de-east-1, sa-west-1 |
 | [Amazon MemoryDB](https://aws.amazon.com/memorydb) | 21 | all except af-south-1, ap-east-2, ap-northeast-3, ap-south-2, ap-southeast-3, ap-southeast-4, ap-southeast-5, ap-southeast-6, ap-southeast-7, ca-west-1, eu-central-2, eusc-de-east-1, il-central-1, me-central-1, me-south-1, mx-central-1, sa-west-1 |
 | [Amazon MQ](https://aws.amazon.com/amazon-mq/) | 37 | all except sa-west-1 |
 | [Amazon Neptune](https://aws.amazon.com/neptune/) | 33 | all except ap-east-2, ap-southeast-6, eu-south-1, mx-central-1, sa-west-1 |
@@ -263,7 +263,7 @@ Every change in AWS's data gets a [release](https://github.com/burib/aws-region-
 | [AWS License Manager](https://aws.amazon.com/license-manager/) | 37 | all except sa-west-1 |
 | [AWS Managed Services (AMS)](https://aws.amazon.com/managed-services/) | 32 | all except ap-east-2, ap-southeast-6, ap-southeast-7, eusc-de-east-1, mx-central-1, sa-west-1 |
 | [AWS Network Firewall](https://aws.amazon.com/network-firewall/) | 37 | all except sa-west-1 |
-| [AWS Network Security Manager](https://aws.amazon.com/network-security-manager/) | 33 | all except me-central-1, me-south-1, sa-west-1, us-gov-east-1, us-gov-west-1 |
+| [AWS Network Security Manager](https://aws.amazon.com/network-security-manager/) | 35 | all except me-central-1, me-south-1, sa-west-1 |
 | [AWS Organizations](https://aws.amazon.com/organizations) | 38 | all |
 | [AWS Outposts](https://aws.amazon.com/outposts/) | 37 | all except sa-west-1 |
 | [AWS Parallel Computing Service (PCS)](https://aws.amazon.com/pcs/) | 27 | all except ap-east-1, ap-east-2, ap-southeast-7, ca-west-1, eu-central-2, eusc-de-east-1, il-central-1, me-central-1, me-south-1, mx-central-1, sa-west-1 |

@@ -1,5 +1,5 @@
 {
-  "count": 150,
+  "count": 152,
   "serviceNames": [
     "AD Connector",
     "AWS AppConfig",
@@ -46,6 +46,7 @@
     "AWS License Manager",
     "AWS Managed Services (AMS)",
     "AWS Network Firewall",
+    "AWS Network Security Manager",
     "AWS Organizations",
     "AWS Outposts",
     "AWS Parallel Computing Service (PCS)",
@@ -113,6 +114,7 @@
     "Amazon Managed Service for Apache Flink",
     "Amazon Managed Service for Prometheus",
     "Amazon Managed Streaming for Apache Kafka (MSK)",
+    "Amazon Managed Workflows for Apache Airflow (MWAA)",
     "Amazon MemoryDB",
     "Amazon Neptune",
     "Amazon OpenSearch Service",

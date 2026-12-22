@@ -2358,7 +2358,7 @@
     "8041afbd3fd2d7949d0a89c6d10dd189c8ff82fa57345af49536618c3b835f64": {
       "code": "8041afbd3fd2d7949d0a89c6d10dd189c8ff82fa57345af49536618c3b835f64",
       "name": "AWS Network Security Manager",
-      "count": 33,
+      "count": 35,
       "regions": [
         "af-south-1",
         "ap-east-1",
@@ -2391,6 +2391,8 @@
         "sa-east-1",
         "us-east-1",
         "us-east-2",
+        "us-gov-east-1",
+        "us-gov-west-1",
         "us-west-1",
         "us-west-2"
       ],
@@ -5920,7 +5922,7 @@
     "26fe1d3c0f059d629a979c578a7b32c39b886d7f3f22d9f83fafe943a4775d5b": {
       "code": "26fe1d3c0f059d629a979c578a7b32c39b886d7f3f22d9f83fafe943a4775d5b",
       "name": "Amazon Managed Workflows for Apache Airflow (MWAA)",
-      "count": 32,
+      "count": 34,
       "regions": [
         "af-south-1",
         "ap-east-1",
@@ -5952,6 +5954,8 @@
         "sa-east-1",
         "us-east-1",
         "us-east-2",
+        "us-gov-east-1",
+        "us-gov-west-1",
         "us-west-1",
         "us-west-2"
       ],
