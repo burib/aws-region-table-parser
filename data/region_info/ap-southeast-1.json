@@ -1,5 +1,5 @@
 {
-  "count": 193,
+  "count": 194,
   "serviceNames": [
     "AD Connector",
     "AWS Amplify",
@@ -103,6 +103,7 @@
     "Amazon Aurora PostgreSQL",
     "Amazon Bedrock",
     "Amazon Bedrock AgentCore",
+    "Amazon Bedrock AgentCore Registry",
     "Amazon Chime SDK",
     "Amazon CloudFront",
     "Amazon CloudWatch",

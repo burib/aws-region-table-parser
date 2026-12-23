@@ -38,13 +38,6 @@
     <path fill="#fff" d="M-128 32h720v480h-720z"/>
     <circle cx="523.1" cy="344.1" r="194.9" fill="#bc002d" transform="translate(-168.4 8.6)scale(.76554)"/>
   </g>
-</symbol><symbol id="flag-au" viewBox="0 0 640 480" preserveAspectRatio="none">
-  <path fill="#012169" d="M0 0h640v480H0z"/>
-  <path fill="#fff" d="M0 0h40l280 210v30h-40L0 30Zm280 0h40v30L40 240H0v-30Z"/>
-  <path fill="#e4002b" d="M186.7 120 320 220v20L160 120ZM160 140 26.7 240H0l160-120ZM0 0l160 120h-26.7L0 20Zm293.3 0H320L160 120v-20Z"/>
-  <path fill="#fff" d="M120 0v240h80V0zM0 80v80h320V80z"/>
-  <path fill="#e4002b" d="M136 0v240h48V0zM0 96v48h320V96z"/>
-  <path fill="#fff" d="m527 396.7-20.5 2.6 2.2 20.5-14.8-14.4-14.7 14.5 2-20.5-20.5-2.4 17.3-11.2-10.9-17.5 19.6 6.5 6.9-19.5 7.1 19.4 19.5-6.7-10.7 17.6zm-3.7-117.2 2.7-13-9.8-9 13.2-1.5 5.5-12.1 5.5 12.1 13.2 1.5-9.8 9 2.7 13-11.6-6.6zm-104.1-60-20.3 2.2 1.8 20.3-14.4-14.5-14.8 14.1 2.4-20.3-20.2-2.7 17.3-10.8-10.5-17.5 19.3 6.8L387 178l6.7 19.3 19.4-6.3-10.9 17.3 17.1 11.2ZM623 186.7l-20.9 2.7 2.3 20.9-15.1-14.7-15 14.8 2.1-21-20.9-2.4 17.7-11.5-11.1-17.9 20 6.7 7-19.8 7.2 19.8 19.9-6.9-11 18zm-96.1-83.5-20.7 2.3 1.9 20.8-14.7-14.8-15.1 14.4 2.4-20.7-20.7-2.8 17.7-11L467 73.5l19.7 6.9 7.3-19.5 6.8 19.7 19.8-6.5-11.1 17.6zM234 385.7l-45.8 5.4 4.6 45.9-32.8-32.4-33 32.2 4.9-45.9-45.8-5.8 38.9-24.8-24-39.4 43.6 15 15.8-43.4 15.5 43.5 43.7-14.7-24.3 39.2 38.8 25.1Z"/>
 </symbol><symbol id="flag-sg" viewBox="0 0 640 480" preserveAspectRatio="none">
   <defs>
     <clipPath id="sg-a">
@@ -57,6 +50,13 @@
     <path fill="#fff" d="M146 40.2a84.4 84.4 0 0 0 .8 165.2 86 86 0 0 1-106.6-59 86 86 0 0 1 59-106c16-4.6 30.8-4.7 46.9-.2z"/>
     <path fill="#fff" d="m133 110 4.9 15-13-9.2-12.8 9.4 4.7-15.2-12.8-9.3 15.9-.2 5-15 5 15h15.8zm17.5 52 5 15.1-13-9.2-12.9 9.3 4.8-15.1-12.8-9.4 15.9-.1 4.9-15.1 5 15h16zm58.5-.4 4.9 15.2-13-9.3-12.8 9.3 4.7-15.1-12.8-9.3 15.9-.2 5-15 5 15h15.8zm17.4-51.6 4.9 15.1-13-9.2-12.8 9.3 4.8-15.1-12.9-9.4 16-.1 4.8-15.1 5 15h16zm-46.3-34.3 5 15.2-13-9.3-12.9 9.4 4.8-15.2-12.8-9.4 15.8-.1 5-15.1 5 15h16z"/>
   </g>
+</symbol><symbol id="flag-au" viewBox="0 0 640 480" preserveAspectRatio="none">
+  <path fill="#012169" d="M0 0h640v480H0z"/>
+  <path fill="#fff" d="M0 0h40l280 210v30h-40L0 30Zm280 0h40v30L40 240H0v-30Z"/>
+  <path fill="#e4002b" d="M186.7 120 320 220v20L160 120ZM160 140 26.7 240H0l160-120ZM0 0l160 120h-26.7L0 20Zm293.3 0H320L160 120v-20Z"/>
+  <path fill="#fff" d="M120 0v240h80V0zM0 80v80h320V80z"/>
+  <path fill="#e4002b" d="M136 0v240h48V0zM0 96v48h320V96z"/>
+  <path fill="#fff" d="m527 396.7-20.5 2.6 2.2 20.5-14.8-14.4-14.7 14.5 2-20.5-20.5-2.4 17.3-11.2-10.9-17.5 19.6 6.5 6.9-19.5 7.1 19.4 19.5-6.7-10.7 17.6zm-3.7-117.2 2.7-13-9.8-9 13.2-1.5 5.5-12.1 5.5 12.1 13.2 1.5-9.8 9 2.7 13-11.6-6.6zm-104.1-60-20.3 2.2 1.8 20.3-14.4-14.5-14.8 14.1 2.4-20.3-20.2-2.7 17.3-10.8-10.5-17.5 19.3 6.8L387 178l6.7 19.3 19.4-6.3-10.9 17.3 17.1 11.2ZM623 186.7l-20.9 2.7 2.3 20.9-15.1-14.7-15 14.8 2.1-21-20.9-2.4 17.7-11.5-11.1-17.9 20 6.7 7-19.8 7.2 19.8 19.9-6.9-11 18zm-96.1-83.5-20.7 2.3 1.9 20.8-14.7-14.8-15.1 14.4 2.4-20.7-20.7-2.8 17.7-11L467 73.5l19.7 6.9 7.3-19.5 6.8 19.7 19.8-6.5-11.1 17.6zM234 385.7l-45.8 5.4 4.6 45.9-32.8-32.4-33 32.2 4.9-45.9-45.8-5.8 38.9-24.8-24-39.4 43.6 15 15.8-43.4 15.5 43.5 43.7-14.7-24.3 39.2 38.8 25.1Z"/>
 </symbol><symbol id="flag-gb" viewBox="0 0 640 480" preserveAspectRatio="none">
   <path fill="#012169" d="M0 0h640v480H0z"/>
   <path fill="#fff" d="M0 0h80l560 420v60h-80L0 60Zm560 0h80v60L80 480H0v-60Z"/>
@@ -64,31 +64,8 @@
   <path fill="#fff" d="M240 0v480h160V0zM0 160v160h640V160z"/>
   <path fill="#c8102e" d="M272 0v480h96V0zM0 192v96h640v-96z"/>
 </symbol><symbol id="flag-ca" viewBox="0 0 640 480" preserveAspectRatio="none">
-  <path fill="#fff" d="M150.1 0h339.7v480H150z"/>
-  <path fill="#d52b1e" d="M-19.7 0h169.8v480H-19.7zm509.5 0h169.8v480H489.9zM201 232l-13.3 4.4 61.4 54c4.7 13.7-1.6 17.8-5.6 25l66.6-8.4-1.6 67 13.9-.3-3.1-66.6 66.7 8c-4.1-8.7-7.8-13.3-4-27.2l61.3-51-10.7-4c-8.8-6.8 3.8-32.6 5.6-48.9 0 0-35.7 12.3-38 5.8l-9.2-17.5-32.6 35.8c-3.5.9-5-.5-5.9-3.5l15-74.8-23.8 13.4q-3.2 1.3-5.2-2.2l-23-46-23.6 47.8q-2.8 2.5-5 .7L264 130.8l13.7 74.1c-1.1 3-3.7 3.8-6.7 2.2l-31.2-35.3c-4 6.5-6.8 17.1-12.2 19.5s-23.5-4.5-35.6-7c4.2 14.8 17 39.6 9 47.7"/>
-</symbol><symbol id="flag-kr" viewBox="0 0 640 480" preserveAspectRatio="none">
-  <defs>
-    <clipPath id="kr-a">
-      <path fill-opacity=".7" d="M-95.8-.4h682.7v512H-95.8z"/>
-    </clipPath>
-  </defs>
-  <g fill-rule="evenodd" clip-path="url(#kr-a)" transform="translate(89.8 .4)scale(.9375)">
-    <path fill="#fff" d="M-95.8-.4H587v512H-95.8Z"/>
-    <g transform="rotate(-56.3 361.6 -101.3)scale(10.66667)">
-      <g id="kr-c">
-        <path id="kr-b" fill="#000001" d="M-6-26H6v2H-6Zm0 3H6v2H-6Zm0 3H6v2H-6Z"/>
-        <use xlink:href="#kr-b" width="100%" height="100%" y="44"/>
-      </g>
-      <path stroke="#fff" d="M0 17v10"/>
-      <path fill="#cd2e3a" d="M0-12a12 12 0 0 1 0 24Z"/>
-      <path fill="#0047a0" d="M0-12a12 12 0 0 0 0 24A6 6 0 0 0 0 0Z"/>
-      <circle cy="-6" r="6" fill="#cd2e3a"/>
-    </g>
-    <g transform="rotate(236.3 191.2 62.2)scale(10.66667)">
-      <use xlink:href="#kr-c" width="100%" height="100%"/>
-      <path stroke="#fff" d="M0-23.5v3M0 17v3.5m0 3v3"/>
-    </g>
-  </g>
+  <path fill="#fff" d="M150.2 0h339.7v480H150.2z"/>
+  <path fill="#d52b1e" d="M0 0h150.2v480H0zm489.9 0H640v480H489.9zM326.2 374l-3-59.7a6.6 6.6 0 0 1 7.6-6.8l59.5 10.4-8-22.1a5 5 0 0 1 1.3-5l65.2-52.8-14.8-7a4.5 4.5 0 0 1-2.4-5.5l13-39.6-37.6 8a4.5 4.5 0 0 1-5-2.6l-7.3-17.1-29.3 31.4a4.5 4.5 0 0 1-7.7-4l14.1-72.8-22.6 13.1a4.5 4.5 0 0 1-6.3-1.9L320 95l-23 45.1a4.5 4.5 0 0 1-6.3 2l-22.6-13.2 14.1 72.9a4.5 4.5 0 0 1-7.7 3.9l-29.3-31.4-7.2 17a4.5 4.5 0 0 1-5 2.7l-37.6-8 12.9 39.6a4.5 4.5 0 0 1-2.4 5.5l-14.7 6.9 65.2 52.7a5 5 0 0 1 1.4 5l-8 22.2 59.4-10.4a6.6 6.6 0 0 1 7.7 6.8l-3.1 59.7z"/>
 </symbol><symbol id="flag-in" viewBox="0 0 640 480" preserveAspectRatio="none">
   <path fill="#f93" d="M0 0h640v160H0z"/>
   <path fill="#fff" d="M0 160h640v160H0z"/>
@@ -113,13 +90,33 @@
     <use xlink:href="#in-d" width="100%" height="100%" transform="rotate(120)"/>
     <use xlink:href="#in-d" width="100%" height="100%" transform="rotate(-120)"/>
   </g>
+</symbol><symbol id="flag-kr" viewBox="0 0 640 480" preserveAspectRatio="none">
+  <defs>
+    <clipPath id="kr-a">
+      <path fill-opacity=".7" d="M-95.8-.4h682.7v512H-95.8z"/>
+    </clipPath>
+  </defs>
+  <g fill-rule="evenodd" clip-path="url(#kr-a)" transform="translate(89.8 .4)scale(.9375)">
+    <path fill="#fff" d="M-95.8-.4H587v512H-95.8Z"/>
+    <g transform="rotate(-56.3 361.6 -101.3)scale(10.66667)">
+      <g id="kr-c">
+        <path id="kr-b" fill="#000001" d="M-6-26H6v2H-6Zm0 3H6v2H-6Zm0 3H6v2H-6Z"/>
+        <use xlink:href="#kr-b" width="100%" height="100%" y="44"/>
+      </g>
+      <path stroke="#fff" d="M0 17v10"/>
+      <path fill="#cd2e3a" d="M0-12a12 12 0 0 1 0 24Z"/>
+      <path fill="#0047a0" d="M0-12a12 12 0 0 0 0 24A6 6 0 0 0 0 0Z"/>
+      <circle cy="-6" r="6" fill="#cd2e3a"/>
+    </g>
+    <g transform="rotate(236.3 191.2 62.2)scale(10.66667)">
+      <use xlink:href="#kr-c" width="100%" height="100%"/>
+      <path stroke="#fff" d="M0-23.5v3M0 17v3.5m0 3v3"/>
+    </g>
+  </g>
 </symbol><symbol id="flag-fr" viewBox="0 0 640 480" preserveAspectRatio="none">
   <path fill="#002654" d="M0 0h213.3v480H0z"/>
   <path fill="#fff" d="M213.3 0h213.4v480H213.3z"/>
   <path fill="#ce1126" d="M426.7 0H640v480H426.7z"/>
-</symbol><symbol id="flag-se" viewBox="0 0 640 480" preserveAspectRatio="none">
-  <path fill="#005293" d="M0 0h640v480H0z"/>
-  <path fill="#fecb00" d="M176 0v192H0v96h176v192h96V288h368v-96H272V0z"/>
 </symbol><symbol id="flag-br" viewBox="0 0 640 480" preserveAspectRatio="none">
   <g stroke-width="1pt">
     <path fill="#229e45" fill-rule="evenodd" d="M0 0h640v480H0z"/>
@@ -164,6 +161,9 @@
     </g>
     <path fill="#309e3a" d="m301.8 204.5 2.3-9.8 7.2 1.7-.3 1.6-5.3-1.2-.5 2.2 4.9 1.1-.4 1.7-4.9-1.2-.6 2.7 5.5 1.3-.4 1.6z"/>
   </g>
+</symbol><symbol id="flag-se" viewBox="0 0 640 480" preserveAspectRatio="none">
+  <path fill="#005293" d="M0 0h640v480H0z"/>
+  <path fill="#fecb00" d="M176 0v192H0v96h176v192h96V288h368v-96H272V0z"/>
 </symbol><symbol id="flag-za" viewBox="0 0 640 480" preserveAspectRatio="none">
   <defs>
     <clipPath id="za-a">
@@ -179,6 +179,12 @@
       <path fill="#007847" d="M-71.9 64V0h95l301.2 204h371.8v104.2H324.3L23 512h-94.9v-63.9l284.4-192L-71.8 64z"/>
       <path fill="#fff" d="M23 0h59.2l253.6 170.7H696V204H324.3zm0 512.1h59.2l253.6-170.6H696v-33.2H324.3L23 512z"/>
     </g>
+  </g>
+</symbol><symbol id="flag-it" viewBox="0 0 640 480" preserveAspectRatio="none">
+  <g fill-rule="evenodd" stroke-width="1pt">
+    <path fill="#fff" d="M0 0h640v480H0z"/>
+    <path fill="#009246" d="M0 0h213.3v480H0z"/>
+    <path fill="#ce2b37" d="M426.7 0H640v480H426.7z"/>
   </g>
 </symbol><symbol id="flag-my" viewBox="0 0 640 480" preserveAspectRatio="none">
   <g clip-path="url(#my-a)">
@@ -205,12 +211,6 @@
       <path fill="#fff" d="M0 0h640v480H0z"/>
     </clipPath>
   </defs>
-</symbol><symbol id="flag-it" viewBox="0 0 640 480" preserveAspectRatio="none">
-  <g fill-rule="evenodd" stroke-width="1pt">
-    <path fill="#fff" d="M0 0h640v480H0z"/>
-    <path fill="#009246" d="M0 0h213.3v480H0z"/>
-    <path fill="#ce2b37" d="M426.7 0H640v480H426.7z"/>
-  </g>
 </symbol><symbol id="flag-es" viewBox="0 0 640 480" preserveAspectRatio="none">
   <path fill="#aa151b" d="M0 0h640v480H0z"/>
   <path fill="#f1bf00" d="M0 120h640v240H0z"/>
@@ -774,14 +774,6 @@
     <path fill="#0038b8" d="M136 320.6 246.2 129l112.4 190.8z"/>
     <path fill="#fff" d="m225.8 191.6 20.9-35.5 21.4 35.4zM182 271.1l-21.7 36 41-.1-19.3-36zm-21.3-66.5 41.2.3-19.8 36.3zm151.2 67 20.9 35.5-41.7-.5zm20.5-67-41.2.3 19.8 36.3zm-114.3 0L189.7 256l28.8 50.3 52.8 1.2 32-51.5-29.6-52z"/>
   </g>
-</symbol><symbol id="flag-ae" viewBox="0 0 640 480" preserveAspectRatio="none">
-  <path fill="#00843d" d="M0 0h640v160H0z"/>
-  <path fill="#fff" d="M0 160h640v160H0z"/>
-  <path fill="#000001" d="M0 320h640v160H0z"/>
-  <path fill="#c8102e" d="M0 0h220v480H0z"/>
-</symbol><symbol id="flag-bh" viewBox="0 0 640 480" preserveAspectRatio="none">
-  <path fill="#fff" d="M0 0h640v480H0"/>
-  <path fill="#ce1126" d="M640 0H96l110.7 48L96 96l110.7 48L96 192l110.7 48L96 288l110.7 48L96 384l110.7 48L96 480h544"/>
 </symbol><symbol id="flag-ch" viewBox="0 0 640 480" preserveAspectRatio="none">
   <g fill-rule="evenodd" stroke-width="1pt">
     <path fill="red" d="M0 0h640v480H0z"/>
@@ -790,6 +782,14 @@
       <path d="M275 90h90v300h-90z"/>
     </g>
   </g>
+</symbol><symbol id="flag-ae" viewBox="0 0 640 480" preserveAspectRatio="none">
+  <path fill="#00843d" d="M0 0h640v160H0z"/>
+  <path fill="#fff" d="M0 160h640v160H0z"/>
+  <path fill="#000001" d="M0 320h640v160H0z"/>
+  <path fill="#c8102e" d="M0 0h220v480H0z"/>
+</symbol><symbol id="flag-bh" viewBox="0 0 640 480" preserveAspectRatio="none">
+  <path fill="#fff" d="M0 0h640v480H0"/>
+  <path fill="#ce1126" d="M640 0H96l110.7 48L96 96l110.7 48L96 192l110.7 48L96 288l110.7 48L96 384l110.7 48L96 480h544"/>
 </symbol><symbol id="flag-id" viewBox="0 0 640 480" preserveAspectRatio="none">
   <path fill="#e70011" d="M0 0h640v240H0Z"/>
   <path fill="#fff" d="M0 240h640v240H0Z"/>
@@ -1291,37 +1291,37 @@
 <g class="row odd"><title>eu-central-1 · Europe (Frankfurt): 194 services</title><rect class="bg" x="0" y="44" width="840" height="22"/><text class="code" x="12" y="55">eu-central-1</text><text class="name" x="130" y="55">Europe (Frankfurt)</text><rect class="bar" x="380" y="47" width="401" height="16" rx="2"/><use href="#flag-de" x="383" y="49" width="16" height="12"/><rect class="flag-edge" x="383" y="49" width="16" height="12"/><text class="count" x="787" y="55">194</text></g>
 <g class="row"><title>eu-west-1 · Europe (Ireland): 194 services</title><rect class="bg" x="0" y="66" width="840" height="22"/><text class="code" x="12" y="77">eu-west-1</text><text class="name" x="130" y="77">Europe (Ireland)</text><rect class="bar" x="380" y="69" width="401" height="16" rx="2"/><use href="#flag-ie" x="383" y="71" width="16" height="12"/><rect class="flag-edge" x="383" y="71" width="16" height="12"/><text class="count" x="787" y="77">194</text></g>
 <g class="row odd"><title>ap-northeast-1 · Asia Pacific (Tokyo): 193 services</title><rect class="bg" x="0" y="88" width="840" height="22"/><text class="code" x="12" y="99">ap-northeast-1</text><text class="name" x="130" y="99">Asia Pacific (Tokyo)</text><rect class="bar" x="380" y="91" width="399" height="16" rx="2"/><use href="#flag-jp" x="383" y="93" width="16" height="12"/><rect class="flag-edge" x="383" y="93" width="16" height="12"/><text class="count" x="785" y="99">193</text></g>
-<g class="row"><title>ap-southeast-2 · Asia Pacific (Sydney): 193 services</title><rect class="bg" x="0" y="110" width="840" height="22"/><text class="code" x="12" y="121">ap-southeast-2</text><text class="name" x="130" y="121">Asia Pacific (Sydney)</text><rect class="bar" x="380" y="113" width="399" height="16" rx="2"/><use href="#flag-au" x="383" y="115" width="16" height="12"/><rect class="flag-edge" x="383" y="115" width="16" height="12"/><text class="count" x="785" y="121">193</text></g>
-<g class="row odd"><title>ap-southeast-1 · Asia Pacific (Singapore): 192 services</title><rect class="bg" x="0" y="132" width="840" height="22"/><text class="code" x="12" y="143">ap-southeast-1</text><text class="name" x="130" y="143">Asia Pacific (Singapore)</text><rect class="bar" x="380" y="135" width="397" height="16" rx="2"/><use href="#flag-sg" x="383" y="137" width="16" height="12"/><rect class="flag-edge" x="383" y="137" width="16" height="12"/><text class="count" x="783" y="143">192</text></g>
+<g class="row"><title>ap-southeast-1 · Asia Pacific (Singapore): 193 services</title><rect class="bg" x="0" y="110" width="840" height="22"/><text class="code" x="12" y="121">ap-southeast-1</text><text class="name" x="130" y="121">Asia Pacific (Singapore)</text><rect class="bar" x="380" y="113" width="399" height="16" rx="2"/><use href="#flag-sg" x="383" y="115" width="16" height="12"/><rect class="flag-edge" x="383" y="115" width="16" height="12"/><text class="count" x="785" y="121">193</text></g>
+<g class="row odd"><title>ap-southeast-2 · Asia Pacific (Sydney): 193 services</title><rect class="bg" x="0" y="132" width="840" height="22"/><text class="code" x="12" y="143">ap-southeast-2</text><text class="name" x="130" y="143">Asia Pacific (Sydney)</text><rect class="bar" x="380" y="135" width="399" height="16" rx="2"/><use href="#flag-au" x="383" y="137" width="16" height="12"/><rect class="flag-edge" x="383" y="137" width="16" height="12"/><text class="count" x="785" y="143">193</text></g>
 <g class="row"><title>eu-west-2 · Europe (London): 192 services</title><rect class="bg" x="0" y="154" width="840" height="22"/><text class="code" x="12" y="165">eu-west-2</text><text class="name" x="130" y="165">Europe (London)</text><rect class="bar" x="380" y="157" width="397" height="16" rx="2"/><use href="#flag-gb" x="383" y="159" width="16" height="12"/><rect class="flag-edge" x="383" y="159" width="16" height="12"/><text class="count" x="783" y="165">192</text></g>
 <g class="row odd"><title>us-east-2 · US East (Ohio): 190 services</title><rect class="bg" x="0" y="176" width="840" height="22"/><text class="code" x="12" y="187">us-east-2</text><text class="name" x="130" y="187">US East (Ohio)</text><rect class="bar" x="380" y="179" width="393" height="16" rx="2"/><use href="#flag-us" x="383" y="181" width="16" height="12"/><rect class="flag-edge" x="383" y="181" width="16" height="12"/><text class="count" x="779" y="187">190</text></g>
 <g class="row"><title>ca-central-1 · Canada (Central): 188 services</title><rect class="bg" x="0" y="198" width="840" height="22"/><text class="code" x="12" y="209">ca-central-1</text><text class="name" x="130" y="209">Canada (Central)</text><rect class="bar" x="380" y="201" width="389" height="16" rx="2"/><use href="#flag-ca" x="383" y="203" width="16" height="12"/><rect class="flag-edge" x="383" y="203" width="16" height="12"/><text class="count" x="775" y="209">188</text></g>
-<g class="row odd"><title>ap-northeast-2 · Asia Pacific (Seoul): 185 services</title><rect class="bg" x="0" y="220" width="840" height="22"/><text class="code" x="12" y="231">ap-northeast-2</text><text class="name" x="130" y="231">Asia Pacific (Seoul)</text><rect class="bar" x="380" y="223" width="383" height="16" rx="2"/><use href="#flag-kr" x="383" y="225" width="16" height="12"/><rect class="flag-edge" x="383" y="225" width="16" height="12"/><text class="count" x="769" y="231">185</text></g>
-<g class="row"><title>ap-south-1 · Asia Pacific (Mumbai): 185 services</title><rect class="bg" x="0" y="242" width="840" height="22"/><text class="code" x="12" y="253">ap-south-1</text><text class="name" x="130" y="253">Asia Pacific (Mumbai)</text><rect class="bar" x="380" y="245" width="383" height="16" rx="2"/><use href="#flag-in" x="383" y="247" width="16" height="12"/><rect class="flag-edge" x="383" y="247" width="16" height="12"/><text class="count" x="769" y="253">185</text></g>
+<g class="row odd"><title>ap-south-1 · Asia Pacific (Mumbai): 186 services</title><rect class="bg" x="0" y="220" width="840" height="22"/><text class="code" x="12" y="231">ap-south-1</text><text class="name" x="130" y="231">Asia Pacific (Mumbai)</text><rect class="bar" x="380" y="223" width="385" height="16" rx="2"/><use href="#flag-in" x="383" y="225" width="16" height="12"/><rect class="flag-edge" x="383" y="225" width="16" height="12"/><text class="count" x="771" y="231">186</text></g>
+<g class="row"><title>ap-northeast-2 · Asia Pacific (Seoul): 185 services</title><rect class="bg" x="0" y="242" width="840" height="22"/><text class="code" x="12" y="253">ap-northeast-2</text><text class="name" x="130" y="253">Asia Pacific (Seoul)</text><rect class="bar" x="380" y="245" width="383" height="16" rx="2"/><use href="#flag-kr" x="383" y="247" width="16" height="12"/><rect class="flag-edge" x="383" y="247" width="16" height="12"/><text class="count" x="769" y="253">185</text></g>
 <g class="row odd"><title>eu-west-3 · Europe (Paris): 175 services</title><rect class="bg" x="0" y="264" width="840" height="22"/><text class="code" x="12" y="275">eu-west-3</text><text class="name" x="130" y="275">Europe (Paris)</text><rect class="bar" x="380" y="267" width="362" height="16" rx="2"/><use href="#flag-fr" x="383" y="269" width="16" height="12"/><rect class="flag-edge" x="383" y="269" width="16" height="12"/><text class="count" x="748" y="275">175</text></g>
-<g class="row"><title>eu-north-1 · Europe (Stockholm): 173 services</title><rect class="bg" x="0" y="286" width="840" height="22"/><text class="code" x="12" y="297">eu-north-1</text><text class="name" x="130" y="297">Europe (Stockholm)</text><rect class="bar" x="380" y="289" width="358" height="16" rx="2"/><use href="#flag-se" x="383" y="291" width="16" height="12"/><rect class="flag-edge" x="383" y="291" width="16" height="12"/><text class="count" x="744" y="297">173</text></g>
-<g class="row odd"><title>sa-east-1 · South America (São Paulo): 173 services</title><rect class="bg" x="0" y="308" width="840" height="22"/><text class="code" x="12" y="319">sa-east-1</text><text class="name" x="130" y="319">South America (São Paulo)</text><rect class="bar" x="380" y="311" width="358" height="16" rx="2"/><use href="#flag-br" x="383" y="313" width="16" height="12"/><rect class="flag-edge" x="383" y="313" width="16" height="12"/><text class="count" x="744" y="319">173</text></g>
+<g class="row"><title>sa-east-1 · South America (São Paulo): 174 services</title><rect class="bg" x="0" y="286" width="840" height="22"/><text class="code" x="12" y="297">sa-east-1</text><text class="name" x="130" y="297">South America (São Paulo)</text><rect class="bar" x="380" y="289" width="360" height="16" rx="2"/><use href="#flag-br" x="383" y="291" width="16" height="12"/><rect class="flag-edge" x="383" y="291" width="16" height="12"/><text class="count" x="746" y="297">174</text></g>
+<g class="row odd"><title>eu-north-1 · Europe (Stockholm): 173 services</title><rect class="bg" x="0" y="308" width="840" height="22"/><text class="code" x="12" y="319">eu-north-1</text><text class="name" x="130" y="319">Europe (Stockholm)</text><rect class="bar" x="380" y="311" width="358" height="16" rx="2"/><use href="#flag-se" x="383" y="313" width="16" height="12"/><rect class="flag-edge" x="383" y="313" width="16" height="12"/><text class="count" x="744" y="319">173</text></g>
 <g class="row"><title>us-gov-west-1 · AWS GovCloud (US-West): 165 services</title><rect class="bg" x="0" y="330" width="840" height="22"/><text class="code" x="12" y="341">us-gov-west-1</text><text class="name" x="130" y="341">AWS GovCloud (US-West)</text><rect class="bar" x="380" y="333" width="341" height="16" rx="2"/><use href="#flag-us" x="383" y="335" width="16" height="12"/><rect class="flag-edge" x="383" y="335" width="16" height="12"/><text class="count" x="727" y="341">165</text></g>
 <g class="row odd"><title>us-west-1 · US West (N. California): 163 services</title><rect class="bg" x="0" y="352" width="840" height="22"/><text class="code" x="12" y="363">us-west-1</text><text class="name" x="130" y="363">US West (N. California)</text><rect class="bar" x="380" y="355" width="337" height="16" rx="2"/><use href="#flag-us" x="383" y="357" width="16" height="12"/><rect class="flag-edge" x="383" y="357" width="16" height="12"/><text class="count" x="723" y="363">163</text></g>
 <g class="row"><title>af-south-1 · Africa (Cape Town): 157 services</title><rect class="bg" x="0" y="374" width="840" height="22"/><text class="code" x="12" y="385">af-south-1</text><text class="name" x="130" y="385">Africa (Cape Town)</text><rect class="bar" x="380" y="377" width="325" height="16" rx="2"/><use href="#flag-za" x="383" y="379" width="16" height="12"/><rect class="flag-edge" x="383" y="379" width="16" height="12"/><text class="count" x="711" y="385">157</text></g>
-<g class="row odd"><title>ap-southeast-5 · Asia Pacific (Malaysia): 154 services</title><rect class="bg" x="0" y="396" width="840" height="22"/><text class="code" x="12" y="407">ap-southeast-5</text><text class="name" x="130" y="407">Asia Pacific (Malaysia)</text><rect class="bar" x="380" y="399" width="319" height="16" rx="2"/><use href="#flag-my" x="383" y="401" width="16" height="12"/><rect class="flag-edge" x="383" y="401" width="16" height="12"/><text class="count" x="705" y="407">154</text></g>
-<g class="row"><title>eu-south-1 · Europe (Milan): 154 services</title><rect class="bg" x="0" y="418" width="840" height="22"/><text class="code" x="12" y="429">eu-south-1</text><text class="name" x="130" y="429">Europe (Milan)</text><rect class="bar" x="380" y="421" width="319" height="16" rx="2"/><use href="#flag-it" x="383" y="423" width="16" height="12"/><rect class="flag-edge" x="383" y="423" width="16" height="12"/><text class="count" x="705" y="429">154</text></g>
+<g class="row odd"><title>eu-south-1 · Europe (Milan): 155 services</title><rect class="bg" x="0" y="396" width="840" height="22"/><text class="code" x="12" y="407">eu-south-1</text><text class="name" x="130" y="407">Europe (Milan)</text><rect class="bar" x="380" y="399" width="321" height="16" rx="2"/><use href="#flag-it" x="383" y="401" width="16" height="12"/><rect class="flag-edge" x="383" y="401" width="16" height="12"/><text class="count" x="707" y="407">155</text></g>
+<g class="row"><title>ap-southeast-5 · Asia Pacific (Malaysia): 154 services</title><rect class="bg" x="0" y="418" width="840" height="22"/><text class="code" x="12" y="429">ap-southeast-5</text><text class="name" x="130" y="429">Asia Pacific (Malaysia)</text><rect class="bar" x="380" y="421" width="319" height="16" rx="2"/><use href="#flag-my" x="383" y="423" width="16" height="12"/><rect class="flag-edge" x="383" y="423" width="16" height="12"/><text class="count" x="705" y="429">154</text></g>
 <g class="row odd"><title>ap-northeast-3 · Asia Pacific (Osaka): 153 services</title><rect class="bg" x="0" y="440" width="840" height="22"/><text class="code" x="12" y="451">ap-northeast-3</text><text class="name" x="130" y="451">Asia Pacific (Osaka)</text><rect class="bar" x="380" y="443" width="317" height="16" rx="2"/><use href="#flag-jp" x="383" y="445" width="16" height="12"/><rect class="flag-edge" x="383" y="445" width="16" height="12"/><text class="count" x="703" y="451">153</text></g>
 <g class="row"><title>eu-south-2 · Europe (Spain): 153 services</title><rect class="bg" x="0" y="462" width="840" height="22"/><text class="code" x="12" y="473">eu-south-2</text><text class="name" x="130" y="473">Europe (Spain)</text><rect class="bar" x="380" y="465" width="317" height="16" rx="2"/><use href="#flag-es" x="383" y="467" width="16" height="12"/><rect class="flag-edge" x="383" y="467" width="16" height="12"/><text class="count" x="703" y="473">153</text></g>
 <g class="row odd"><title>us-gov-east-1 · AWS GovCloud (US-East): 151 services</title><rect class="bg" x="0" y="484" width="840" height="22"/><text class="code" x="12" y="495">us-gov-east-1</text><text class="name" x="130" y="495">AWS GovCloud (US-East)</text><rect class="bar" x="380" y="487" width="312" height="16" rx="2"/><use href="#flag-us" x="383" y="489" width="16" height="12"/><rect class="flag-edge" x="383" y="489" width="16" height="12"/><text class="count" x="698" y="495">151</text></g>
 <g class="row"><title>ap-east-1 · Asia Pacific (Hong Kong): 150 services</title><rect class="bg" x="0" y="506" width="840" height="22"/><text class="code" x="12" y="517">ap-east-1</text><text class="name" x="130" y="517">Asia Pacific (Hong Kong)</text><rect class="bar" x="380" y="509" width="310" height="16" rx="2"/><use href="#flag-hk" x="383" y="511" width="16" height="12"/><rect class="flag-edge" x="383" y="511" width="16" height="12"/><text class="count" x="696" y="517">150</text></g>
 <g class="row odd"><title>il-central-1 · Israel (Tel Aviv): 145 services</title><rect class="bg" x="0" y="528" width="840" height="22"/><text class="code" x="12" y="539">il-central-1</text><text class="name" x="130" y="539">Israel (Tel Aviv)</text><rect class="bar" x="380" y="531" width="300" height="16" rx="2"/><use href="#flag-il" x="383" y="533" width="16" height="12"/><rect class="flag-edge" x="383" y="533" width="16" height="12"/><text class="count" x="686" y="539">145</text></g>
 <g class="row"><title>ap-south-2 · Asia Pacific (Hyderabad): 144 services</title><rect class="bg" x="0" y="550" width="840" height="22"/><text class="code" x="12" y="561">ap-south-2</text><text class="name" x="130" y="561">Asia Pacific (Hyderabad)</text><rect class="bar" x="380" y="553" width="298" height="16" rx="2"/><use href="#flag-in" x="383" y="555" width="16" height="12"/><rect class="flag-edge" x="383" y="555" width="16" height="12"/><text class="count" x="684" y="561">144</text></g>
-<g class="row odd"><title>me-central-1 · Middle East (UAE): 144 services</title><rect class="bg" x="0" y="572" width="840" height="22"/><text class="code" x="12" y="583">me-central-1</text><text class="name" x="130" y="583">Middle East (UAE)</text><rect class="bar" x="380" y="575" width="298" height="16" rx="2"/><use href="#flag-ae" x="383" y="577" width="16" height="12"/><rect class="flag-edge" x="383" y="577" width="16" height="12"/><text class="count" x="684" y="583">144</text></g>
-<g class="row"><title>me-south-1 · Middle East (Bahrain): 144 services</title><rect class="bg" x="0" y="594" width="840" height="22"/><text class="code" x="12" y="605">me-south-1</text><text class="name" x="130" y="605">Middle East (Bahrain)</text><rect class="bar" x="380" y="597" width="298" height="16" rx="2"/><use href="#flag-bh" x="383" y="599" width="16" height="12"/><rect class="flag-edge" x="383" y="599" width="16" height="12"/><text class="count" x="684" y="605">144</text></g>
-<g class="row odd"><title>eu-central-2 · Europe (Zurich): 143 services</title><rect class="bg" x="0" y="616" width="840" height="22"/><text class="code" x="12" y="627">eu-central-2</text><text class="name" x="130" y="627">Europe (Zurich)</text><rect class="bar" x="380" y="619" width="296" height="16" rx="2"/><use href="#flag-ch" x="383" y="621" width="16" height="12"/><rect class="flag-edge" x="383" y="621" width="16" height="12"/><text class="count" x="682" y="627">143</text></g>
-<g class="row"><title>ap-southeast-3 · Asia Pacific (Jakarta): 141 services</title><rect class="bg" x="0" y="638" width="840" height="22"/><text class="code" x="12" y="649">ap-southeast-3</text><text class="name" x="130" y="649">Asia Pacific (Jakarta)</text><rect class="bar" x="380" y="641" width="292" height="16" rx="2"/><use href="#flag-id" x="383" y="643" width="16" height="12"/><rect class="flag-edge" x="383" y="643" width="16" height="12"/><text class="count" x="678" y="649">141</text></g>
-<g class="row odd"><title>ap-southeast-4 · Asia Pacific (Melbourne): 141 services</title><rect class="bg" x="0" y="660" width="840" height="22"/><text class="code" x="12" y="671">ap-southeast-4</text><text class="name" x="130" y="671">Asia Pacific (Melbourne)</text><rect class="bar" x="380" y="663" width="292" height="16" rx="2"/><use href="#flag-au" x="383" y="665" width="16" height="12"/><rect class="flag-edge" x="383" y="665" width="16" height="12"/><text class="count" x="678" y="671">141</text></g>
-<g class="row"><title>ap-southeast-7 · Asia Pacific (Thailand): 133 services</title><rect class="bg" x="0" y="682" width="840" height="22"/><text class="code" x="12" y="693">ap-southeast-7</text><text class="name" x="130" y="693">Asia Pacific (Thailand)</text><rect class="bar" x="380" y="685" width="275" height="16" rx="2"/><use href="#flag-th" x="383" y="687" width="16" height="12"/><rect class="flag-edge" x="383" y="687" width="16" height="12"/><text class="count" x="661" y="693">133</text></g>
-<g class="row odd"><title>ca-west-1 · Canada West (Calgary): 133 services</title><rect class="bg" x="0" y="704" width="840" height="22"/><text class="code" x="12" y="715">ca-west-1</text><text class="name" x="130" y="715">Canada West (Calgary)</text><rect class="bar" x="380" y="707" width="275" height="16" rx="2"/><use href="#flag-ca" x="383" y="709" width="16" height="12"/><rect class="flag-edge" x="383" y="709" width="16" height="12"/><text class="count" x="661" y="715">133</text></g>
+<g class="row odd"><title>eu-central-2 · Europe (Zurich): 144 services</title><rect class="bg" x="0" y="572" width="840" height="22"/><text class="code" x="12" y="583">eu-central-2</text><text class="name" x="130" y="583">Europe (Zurich)</text><rect class="bar" x="380" y="575" width="298" height="16" rx="2"/><use href="#flag-ch" x="383" y="577" width="16" height="12"/><rect class="flag-edge" x="383" y="577" width="16" height="12"/><text class="count" x="684" y="583">144</text></g>
+<g class="row"><title>me-central-1 · Middle East (UAE): 144 services</title><rect class="bg" x="0" y="594" width="840" height="22"/><text class="code" x="12" y="605">me-central-1</text><text class="name" x="130" y="605">Middle East (UAE)</text><rect class="bar" x="380" y="597" width="298" height="16" rx="2"/><use href="#flag-ae" x="383" y="599" width="16" height="12"/><rect class="flag-edge" x="383" y="599" width="16" height="12"/><text class="count" x="684" y="605">144</text></g>
+<g class="row odd"><title>me-south-1 · Middle East (Bahrain): 144 services</title><rect class="bg" x="0" y="616" width="840" height="22"/><text class="code" x="12" y="627">me-south-1</text><text class="name" x="130" y="627">Middle East (Bahrain)</text><rect class="bar" x="380" y="619" width="298" height="16" rx="2"/><use href="#flag-bh" x="383" y="621" width="16" height="12"/><rect class="flag-edge" x="383" y="621" width="16" height="12"/><text class="count" x="684" y="627">144</text></g>
+<g class="row"><title>ap-southeast-3 · Asia Pacific (Jakarta): 142 services</title><rect class="bg" x="0" y="638" width="840" height="22"/><text class="code" x="12" y="649">ap-southeast-3</text><text class="name" x="130" y="649">Asia Pacific (Jakarta)</text><rect class="bar" x="380" y="641" width="294" height="16" rx="2"/><use href="#flag-id" x="383" y="643" width="16" height="12"/><rect class="flag-edge" x="383" y="643" width="16" height="12"/><text class="count" x="680" y="649">142</text></g>
+<g class="row odd"><title>ap-southeast-4 · Asia Pacific (Melbourne): 142 services</title><rect class="bg" x="0" y="660" width="840" height="22"/><text class="code" x="12" y="671">ap-southeast-4</text><text class="name" x="130" y="671">Asia Pacific (Melbourne)</text><rect class="bar" x="380" y="663" width="294" height="16" rx="2"/><use href="#flag-au" x="383" y="665" width="16" height="12"/><rect class="flag-edge" x="383" y="665" width="16" height="12"/><text class="count" x="680" y="671">142</text></g>
+<g class="row"><title>ca-west-1 · Canada West (Calgary): 134 services</title><rect class="bg" x="0" y="682" width="840" height="22"/><text class="code" x="12" y="693">ca-west-1</text><text class="name" x="130" y="693">Canada West (Calgary)</text><rect class="bar" x="380" y="685" width="277" height="16" rx="2"/><use href="#flag-ca" x="383" y="687" width="16" height="12"/><rect class="flag-edge" x="383" y="687" width="16" height="12"/><text class="count" x="663" y="693">134</text></g>
+<g class="row odd"><title>ap-southeast-7 · Asia Pacific (Thailand): 133 services</title><rect class="bg" x="0" y="704" width="840" height="22"/><text class="code" x="12" y="715">ap-southeast-7</text><text class="name" x="130" y="715">Asia Pacific (Thailand)</text><rect class="bar" x="380" y="707" width="275" height="16" rx="2"/><use href="#flag-th" x="383" y="709" width="16" height="12"/><rect class="flag-edge" x="383" y="709" width="16" height="12"/><text class="count" x="661" y="715">133</text></g>
 <g class="row"><title>ap-southeast-6 · AWS Asia Pacific (New Zealand): 127 services</title><rect class="bg" x="0" y="726" width="840" height="22"/><text class="code" x="12" y="737">ap-southeast-6</text><text class="name" x="130" y="737">AWS Asia Pacific (New Zealand)</text><rect class="bar" x="380" y="729" width="263" height="16" rx="2"/><use href="#flag-nz" x="383" y="731" width="16" height="12"/><rect class="flag-edge" x="383" y="731" width="16" height="12"/><text class="count" x="649" y="737">127</text></g>
 <g class="row odd"><title>mx-central-1 · Mexico (Central): 126 services</title><rect class="bg" x="0" y="748" width="840" height="22"/><text class="code" x="12" y="759">mx-central-1</text><text class="name" x="130" y="759">Mexico (Central)</text><rect class="bar" x="380" y="751" width="261" height="16" rx="2"/><use href="#flag-mx" x="383" y="753" width="16" height="12"/><rect class="flag-edge" x="383" y="753" width="16" height="12"/><text class="count" x="647" y="759">126</text></g>
-<g class="row"><title>ap-east-2 · Asia Pacific (Taipei): 121 services</title><rect class="bg" x="0" y="770" width="840" height="22"/><text class="code" x="12" y="781">ap-east-2</text><text class="name" x="130" y="781">Asia Pacific (Taipei)</text><rect class="bar" x="380" y="773" width="250" height="16" rx="2"/><use href="#flag-tw" x="383" y="775" width="16" height="12"/><rect class="flag-edge" x="383" y="775" width="16" height="12"/><text class="count" x="636" y="781">121</text></g>
+<g class="row"><title>ap-east-2 · Asia Pacific (Taipei): 122 services</title><rect class="bg" x="0" y="770" width="840" height="22"/><text class="code" x="12" y="781">ap-east-2</text><text class="name" x="130" y="781">Asia Pacific (Taipei)</text><rect class="bar" x="380" y="773" width="252" height="16" rx="2"/><use href="#flag-tw" x="383" y="775" width="16" height="12"/><rect class="flag-edge" x="383" y="775" width="16" height="12"/><text class="count" x="638" y="781">122</text></g>
 <g class="row odd"><title>eusc-de-east-1 · AWS European Sovereign Cloud (Germany): 115 services</title><rect class="bg" x="0" y="792" width="840" height="22"/><text class="code" x="12" y="803">eusc-de-east-1</text><text class="name" x="130" y="803">AWS European Sovereign Cloud (Germany)</text><rect class="bar" x="380" y="795" width="238" height="16" rx="2"/><use href="#flag-eu" x="383" y="797" width="16" height="12"/><rect class="flag-edge" x="383" y="797" width="16" height="12"/><text class="count" x="624" y="803">115</text></g>
 <g class="row"><title>cn-northwest-1 · China (Ningxia): 114 services</title><rect class="bg" x="0" y="814" width="840" height="22"/><text class="code" x="12" y="825">cn-northwest-1</text><text class="name" x="130" y="825">China (Ningxia)</text><rect class="bar" x="380" y="817" width="236" height="16" rx="2"/><use href="#flag-cn" x="383" y="819" width="16" height="12"/><rect class="flag-edge" x="383" y="819" width="16" height="12"/><text class="count" x="622" y="825">114</text></g>
 <g class="row odd"><title>cn-north-1 · China (Beijing): 113 services</title><rect class="bg" x="0" y="836" width="840" height="22"/><text class="code" x="12" y="847">cn-north-1</text><text class="name" x="130" y="847">China (Beijing)</text><rect class="bar" x="380" y="839" width="234" height="16" rx="2"/><use href="#flag-cn" x="383" y="841" width="16" height="12"/><rect class="flag-edge" x="383" y="841" width="16" height="12"/><text class="count" x="620" y="847">113</text></g>

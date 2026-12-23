@@ -318,7 +318,7 @@
     ]
   },
   "ap-east-2": {
-    "count": 121,
+    "count": 122,
     "serviceNames": [
       "AD Connector",
       "AWS AppConfig",
@@ -370,6 +370,7 @@
       "AWS Storage Gateway",
       "AWS Sustainability",
       "AWS Systems Manager",
+      "AWS Systems Manager Cloud Extensions",
       "AWS Transfer Family",
       "AWS Transit Gateway",
       "AWS VPN",
@@ -992,7 +993,7 @@
     ]
   },
   "ap-south-1": {
-    "count": 185,
+    "count": 186,
     "serviceNames": [
       "AD Connector",
       "AWS Amplify",
@@ -1092,6 +1093,7 @@
       "Amazon Aurora PostgreSQL",
       "Amazon Bedrock",
       "Amazon Bedrock AgentCore",
+      "Amazon Bedrock AgentCore Registry",
       "Amazon Chime SDK",
       "Amazon CloudFront",
       "Amazon CloudWatch",
@@ -1331,7 +1333,7 @@
     ]
   },
   "ap-southeast-1": {
-    "count": 193,
+    "count": 194,
     "serviceNames": [
       "AD Connector",
       "AWS Amplify",
@@ -1435,6 +1437,7 @@
       "Amazon Aurora PostgreSQL",
       "Amazon Bedrock",
       "Amazon Bedrock AgentCore",
+      "Amazon Bedrock AgentCore Registry",
       "Amazon Chime SDK",
       "Amazon CloudFront",
       "Amazon CloudWatch",
@@ -1728,7 +1731,7 @@
     ]
   },
   "ap-southeast-3": {
-    "count": 141,
+    "count": 142,
     "serviceNames": [
       "AD Connector",
       "AWS AppConfig",
@@ -1792,6 +1795,7 @@
       "AWS Storage Gateway",
       "AWS Sustainability",
       "AWS Systems Manager",
+      "AWS Systems Manager Cloud Extensions",
       "AWS Transfer Family",
       "AWS Transit Gateway",
       "AWS VPN",
@@ -1874,7 +1878,7 @@
     ]
   },
   "ap-southeast-4": {
-    "count": 141,
+    "count": 142,
     "serviceNames": [
       "AD Connector",
       "AWS AppConfig",
@@ -1941,6 +1945,7 @@
       "AWS Storage Gateway",
       "AWS Sustainability",
       "AWS Systems Manager",
+      "AWS Systems Manager Cloud Extensions",
       "AWS Transfer Family",
       "AWS Transit Gateway",
       "AWS VPN",
@@ -2643,7 +2648,7 @@
     ]
   },
   "ca-west-1": {
-    "count": 133,
+    "count": 134,
     "serviceNames": [
       "AD Connector",
       "AWS AppConfig",
@@ -2701,6 +2706,7 @@
       "AWS Storage Gateway",
       "AWS Sustainability",
       "AWS Systems Manager",
+      "AWS Systems Manager Cloud Extensions",
       "AWS Transfer Family",
       "AWS Transit Gateway",
       "AWS VPN",
@@ -3218,7 +3224,7 @@
     ]
   },
   "eu-central-2": {
-    "count": 143,
+    "count": 144,
     "serviceNames": [
       "AD Connector",
       "AWS AppConfig",
@@ -3282,6 +3288,7 @@
       "AWS Storage Gateway",
       "AWS Sustainability",
       "AWS Systems Manager",
+      "AWS Systems Manager Cloud Extensions",
       "AWS Transfer Family",
       "AWS Transit Gateway",
       "AWS VPN",
@@ -3544,7 +3551,7 @@
     ]
   },
   "eu-south-1": {
-    "count": 154,
+    "count": 155,
     "serviceNames": [
       "AD Connector",
       "AWS Amplify",
@@ -3616,6 +3623,7 @@
       "AWS Storage Gateway",
       "AWS Sustainability",
       "AWS Systems Manager",
+      "AWS Systems Manager Cloud Extensions",
       "AWS Transfer Family",
       "AWS Transit Gateway",
       "AWS VPN",
@@ -5139,7 +5147,7 @@
     ]
   },
   "sa-east-1": {
-    "count": 173,
+    "count": 174,
     "serviceNames": [
       "AD Connector",
       "AWS Amplify",
@@ -5234,6 +5242,7 @@
       "Amazon Aurora PostgreSQL",
       "Amazon Bedrock",
       "Amazon Bedrock AgentCore",
+      "Amazon Bedrock AgentCore Registry",
       "Amazon Chime SDK",
       "Amazon CloudFront",
       "Amazon CloudWatch",

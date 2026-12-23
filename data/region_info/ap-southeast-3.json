@@ -1,5 +1,5 @@
 {
-  "count": 141,
+  "count": 142,
   "serviceNames": [
     "AD Connector",
     "AWS AppConfig",
@@ -63,6 +63,7 @@
     "AWS Storage Gateway",
     "AWS Sustainability",
     "AWS Systems Manager",
+    "AWS Systems Manager Cloud Extensions",
     "AWS Transfer Family",
     "AWS Transit Gateway",
     "AWS VPN",
