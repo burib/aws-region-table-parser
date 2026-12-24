@@ -1,6 +1,6 @@
 {
   "af-south-1": {
-    "count": 158,
+    "count": 159,
     "serviceNames": [
       "AD Connector",
       "AWS AppConfig",
@@ -73,6 +73,7 @@
       "AWS Storage Gateway",
       "AWS Sustainability",
       "AWS Systems Manager",
+      "AWS Systems Manager Cloud Extensions",
       "AWS Transfer Family",
       "AWS Transit Gateway",
       "AWS VPN",
@@ -163,7 +164,7 @@
     ]
   },
   "ap-east-1": {
-    "count": 150,
+    "count": 151,
     "serviceNames": [
       "AD Connector",
       "AWS Amplify",
@@ -232,6 +233,7 @@
       "AWS Storage Gateway",
       "AWS Sustainability",
       "AWS Systems Manager",
+      "AWS Systems Manager Cloud Extensions",
       "AWS Transfer Family",
       "AWS Transit Gateway",
       "AWS VPN",
@@ -644,7 +646,7 @@
     ]
   },
   "ap-northeast-2": {
-    "count": 186,
+    "count": 187,
     "serviceNames": [
       "AD Connector",
       "AWS Amplify",
@@ -742,6 +744,7 @@
       "Amazon Aurora PostgreSQL",
       "Amazon Bedrock",
       "Amazon Bedrock AgentCore",
+      "Amazon Bedrock AgentCore Registry",
       "Amazon Chime SDK",
       "Amazon CloudFront",
       "Amazon CloudWatch",
@@ -1184,7 +1187,7 @@
     ]
   },
   "ap-south-2": {
-    "count": 144,
+    "count": 145,
     "serviceNames": [
       "AD Connector",
       "AWS AppConfig",
@@ -1252,6 +1255,7 @@
       "AWS Storage Gateway",
       "AWS Sustainability",
       "AWS Systems Manager",
+      "AWS Systems Manager Cloud Extensions",
       "AWS Transfer Family",
       "AWS Transit Gateway",
       "AWS VPN",
@@ -2025,7 +2029,7 @@
     ]
   },
   "ap-southeast-5": {
-    "count": 154,
+    "count": 155,
     "serviceNames": [
       "AD Connector",
       "AWS AppConfig",
@@ -2095,6 +2099,7 @@
       "AWS Storage Gateway",
       "AWS Sustainability",
       "AWS Systems Manager",
+      "AWS Systems Manager Cloud Extensions",
       "AWS Transfer Family",
       "AWS Transit Gateway",
       "AWS VPN",
@@ -2184,7 +2189,7 @@
     ]
   },
   "ap-southeast-6": {
-    "count": 127,
+    "count": 128,
     "serviceNames": [
       "AD Connector",
       "AWS AppConfig",
@@ -2244,6 +2249,7 @@
       "AWS Storage Gateway",
       "AWS Sustainability",
       "AWS Systems Manager",
+      "AWS Systems Manager Cloud Extensions",
       "AWS Transfer Family",
       "AWS Transit Gateway",
       "AWS VPN",
@@ -2316,7 +2322,7 @@
     ]
   },
   "ap-southeast-7": {
-    "count": 133,
+    "count": 134,
     "serviceNames": [
       "AD Connector",
       "AWS AppConfig",
@@ -2373,6 +2379,7 @@
       "AWS Storage Gateway",
       "AWS Sustainability",
       "AWS Systems Manager",
+      "AWS Systems Manager Cloud Extensions",
       "AWS Transfer Family",
       "AWS Transit Gateway",
       "AWS VPN",
@@ -3373,7 +3380,7 @@
     ]
   },
   "eu-north-1": {
-    "count": 173,
+    "count": 174,
     "serviceNames": [
       "AD Connector",
       "AWS Amplify",
@@ -3470,6 +3477,7 @@
       "Amazon Aurora PostgreSQL",
       "Amazon Bedrock",
       "Amazon Bedrock AgentCore",
+      "Amazon Bedrock AgentCore Registry",
       "Amazon Braket",
       "Amazon Chime SDK",
       "Amazon CloudFront",
@@ -3711,7 +3719,7 @@
     ]
   },
   "eu-south-2": {
-    "count": 153,
+    "count": 154,
     "serviceNames": [
       "AD Connector",
       "AWS AppConfig",
@@ -3779,6 +3787,7 @@
       "AWS Storage Gateway",
       "AWS Sustainability",
       "AWS Systems Manager",
+      "AWS Systems Manager Cloud Extensions",
       "AWS Transfer Family",
       "AWS Transit Gateway",
       "AWS VPN",
@@ -4566,7 +4575,7 @@
     ]
   },
   "il-central-1": {
-    "count": 146,
+    "count": 147,
     "serviceNames": [
       "AD Connector",
       "AWS AppConfig",
@@ -4631,6 +4640,7 @@
       "AWS Storage Gateway",
       "AWS Sustainability",
       "AWS Systems Manager",
+      "AWS Systems Manager Cloud Extensions",
       "AWS Transfer Family",
       "AWS Transit Gateway",
       "AWS VPN",
@@ -5016,7 +5026,7 @@
     ]
   },
   "mx-central-1": {
-    "count": 126,
+    "count": 127,
     "serviceNames": [
       "AD Connector",
       "AWS AppConfig",
@@ -5068,6 +5078,7 @@
       "AWS Storage Gateway",
       "AWS Sustainability",
       "AWS Systems Manager",
+      "AWS Systems Manager Cloud Extensions",
       "AWS Transfer Family",
       "AWS Transit Gateway",
       "AWS VPN",
