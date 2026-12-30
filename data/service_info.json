@@ -6730,7 +6730,7 @@
     "bae222546ab054688f3085c1f4e012a9c4856c12297c2c7f9d334817341050c8": {
       "code": "bae222546ab054688f3085c1f4e012a9c4856c12297c2c7f9d334817341050c8",
       "name": "Amazon S3 on Outposts",
-      "count": 25,
+      "count": 26,
       "regions": [
         "af-south-1",
         "ap-east-1",
@@ -6745,6 +6745,7 @@
         "eu-central-1",
         "eu-north-1",
         "eu-south-1",
+        "eu-south-2",
         "eu-west-1",
         "eu-west-2",
         "eu-west-3",

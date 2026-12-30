@@ -1,5 +1,5 @@
 {
-  "count": 154,
+  "count": 155,
   "serviceNames": [
     "AD Connector",
     "AWS AppConfig",
@@ -136,6 +136,7 @@
     "Amazon Route 53",
     "Amazon Route 53 Private DNS",
     "Amazon Route 53 Public DNS",
+    "Amazon S3 on Outposts",
     "Amazon SageMaker AI",
     "Amazon Simple Email Service (SES)",
     "Amazon Simple Notification Service (SNS)",

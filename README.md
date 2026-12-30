@@ -44,7 +44,7 @@ Every change in AWS's data gets a [release](https://github.com/burib/aws-region-
 - **npm:** every release is also a new version of [`aws-region-table-parser`](https://www.npmjs.com/package/aws-region-table-parser).
 
 <!--START_SECTION:region_summary-->
-**203 services** in **38 regions**, plus [AWS China](#aws-china) with 123 services in 2 regions · data as of 2026-12-24
+**203 services** in **38 regions**, plus [AWS China](#aws-china) with 123 services in 2 regions · data as of 2026-12-30
 
 ## Services per region
 
@@ -77,7 +77,7 @@ Every change in AWS's data gets a [release](https://github.com/burib/aws-region-
 | [af-south-1](./data/region_info/af-south-1.json) | Africa (Cape Town) | 158 |
 | [ap-southeast-5](./data/region_info/ap-southeast-5.json) | Asia Pacific (Malaysia) | 155 |
 | [eu-south-1](./data/region_info/eu-south-1.json) | Europe (Milan) | 155 |
-| [eu-south-2](./data/region_info/eu-south-2.json) | Europe (Spain) | 154 |
+| [eu-south-2](./data/region_info/eu-south-2.json) | Europe (Spain) | 155 |
 | [ap-northeast-3](./data/region_info/ap-northeast-3.json) | Asia Pacific (Osaka) | 153 |
 | [ap-east-1](./data/region_info/ap-east-1.json) | Asia Pacific (Hong Kong) | 151 |
 | [us-gov-east-1](./data/region_info/us-gov-east-1.json) | AWS GovCloud (US-East) | 151 |
@@ -184,7 +184,7 @@ Every change in AWS's data gets a [release](https://github.com/burib/aws-region-
 | [Amazon Route 53](https://aws.amazon.com/route53/) | 38 | all |
 | [Amazon Route 53 Private DNS](http://aws.amazon.com/route53/) | 38 | all |
 | [Amazon Route 53 Public DNS](https://aws.amazon.com/route53/) | 38 | all |
-| [Amazon S3 on Outposts](https://aws.amazon.com/s3/outposts/) | 25 | all except ap-east-2, ap-south-2, ap-southeast-4, ap-southeast-5, ap-southeast-6, ap-southeast-7, ca-west-1, eu-central-2, eu-south-2, eusc-de-east-1, me-central-1, mx-central-1, sa-west-1 |
+| [Amazon S3 on Outposts](https://aws.amazon.com/s3/outposts/) | 26 | all except ap-east-2, ap-south-2, ap-southeast-4, ap-southeast-5, ap-southeast-6, ap-southeast-7, ca-west-1, eu-central-2, eusc-de-east-1, me-central-1, mx-central-1, sa-west-1 |
 | [Amazon SageMaker AI](https://aws.amazon.com/sagemaker-ai/) | 37 | all except sa-west-1 |
 | [Amazon SageMaker Ground Truth](https://aws.amazon.com/sagemaker/ai/groundtruth/) | 12 | ap-northeast-1, ap-northeast-2, ap-south-1, ap-southeast-1, ap-southeast-2, ca-central-1, eu-central-1, eu-west-1, eu-west-2, us-east-1, us-east-2, us-west-2 |
 | [Amazon Security Lake](https://aws.amazon.com/security-lake/) | 19 | ap-northeast-1, ap-northeast-2, ap-northeast-3, ap-south-1, ap-southeast-1, ap-southeast-2, ca-central-1, eu-central-1, eu-north-1, eu-west-1, eu-west-2, eu-west-3, sa-east-1, us-east-1, us-east-2, us-gov-east-1, us-gov-west-1, us-west-1, us-west-2 |
