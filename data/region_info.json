@@ -5338,7 +5338,7 @@
     ]
   },
   "sa-west-1": {
-    "count": 78,
+    "count": 79,
     "serviceNames": [
       "AWS AppConfig",
       "AWS Application Auto Scaling",
@@ -5346,6 +5346,7 @@
       "AWS Batch",
       "AWS Certificate Manager (ACM)",
       "AWS Cloud Map",
+      "AWS Cloud WAN",
       "AWS CloudFormation",
       "AWS CloudTrail",
       "AWS CodeDeploy",

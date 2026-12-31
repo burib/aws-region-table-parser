@@ -532,7 +532,7 @@
     "619dceeb166378a0a37f3f15f57722f32ab753bfbf0be0cac5e7bdf698f5385f": {
       "code": "619dceeb166378a0a37f3f15f57722f32ab753bfbf0be0cac5e7bdf698f5385f",
       "name": "AWS Cloud WAN",
-      "count": 33,
+      "count": 34,
       "regions": [
         "af-south-1",
         "ap-east-2",
@@ -561,6 +561,7 @@
         "il-central-1",
         "me-central-1",
         "me-south-1",
+        "sa-west-1",
         "us-east-1",
         "us-east-2",
         "us-gov-east-1",

@@ -44,7 +44,7 @@ Every change in AWS's data gets a [release](https://github.com/burib/aws-region-
 - **npm:** every release is also a new version of [`aws-region-table-parser`](https://www.npmjs.com/package/aws-region-table-parser).
 
 <!--START_SECTION:region_summary-->
-**203 services** in **38 regions**, plus [AWS China](#aws-china) with 123 services in 2 regions · data as of 2026-12-30
+**203 services** in **38 regions**, plus [AWS China](#aws-china) with 123 services in 2 regions · data as of 2026-12-31
 
 ## Services per region
 
@@ -96,7 +96,7 @@ Every change in AWS's data gets a [release](https://github.com/burib/aws-region-
 | [eusc-de-east-1](./data/region_info/eusc-de-east-1.json) | AWS European Sovereign Cloud (Germany) | 115 |
 | [cn-northwest-1](./data/region_info/cn-northwest-1.json) | China (Ningxia) | 114 |
 | [cn-north-1](./data/region_info/cn-north-1.json) | China (Beijing) | 113 |
-| [sa-west-1](./data/region_info/sa-west-1.json) | South America (Chile) | 78 |
+| [sa-west-1](./data/region_info/sa-west-1.json) | South America (Chile) | 79 |
 
 ## Where each service is available
 
@@ -214,7 +214,7 @@ Every change in AWS's data gets a [release](https://github.com/burib/aws-region-
 | [AWS Certificate Manager (ACM)](https://aws.amazon.com/certificate-manager/) | 38 | all |
 | [AWS Client VPN](https://aws.amazon.com/vpn/client-vpn/) | 36 | all except eusc-de-east-1, sa-west-1 |
 | [AWS Cloud Map](https://aws.amazon.com/cloud-map/) | 38 | all |
-| [AWS Cloud WAN](https://aws.amazon.com/cloud-wan/) | 33 | all except ap-east-1, eusc-de-east-1, mx-central-1, sa-east-1, sa-west-1 |
+| [AWS Cloud WAN](https://aws.amazon.com/cloud-wan/) | 34 | all except ap-east-1, eusc-de-east-1, mx-central-1, sa-east-1 |
 | [AWS CloudFormation](https://aws.amazon.com/cloudformation/) | 38 | all |
 | [AWS CloudHSM](https://aws.amazon.com/cloudhsm/) | 34 | all except ap-east-2, ap-southeast-4, eusc-de-east-1, sa-west-1 |
 | [AWS CloudShell](https://aws.amazon.com/cloudshell/) | 33 | all except ap-east-2, ap-southeast-6, eusc-de-east-1, mx-central-1, sa-west-1 |
